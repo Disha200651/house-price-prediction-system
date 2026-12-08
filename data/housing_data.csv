@@ -1,0 +1,2007 @@
+City,City_Tier,Location,Area_SqFt,Bedrooms,Bathrooms,Property_Age,Garage_Cars,Construction_Quality,SalePrice
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1684.0,4,3.0,26.0,2,Good,8774000.0
+Belagavi,Tier-2 City,Developing Suburb,783.0,1,1.0,32.0,1,Good,1882000.0
+Surat,Tier-2 City,IT / Airport Corridor,,3,2.0,44.0,2,Average,4824000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,1697.0,4,4.0,10.0,1,Average,6444000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,2003.0,3,2.0,,0,Poor,4807000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1640.0,3,2.0,31.0,0,Average,3891000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1685.0,2,2.0,33.0,2,Excellent,8759000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1321.0,2,3.0,38.0,1,Average,2572000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1488.0,2,3.0,40.0,1,Good,3639000.0
+Jaipur,Tier-2 City,Prime City Center,1917.0,2,2.0,33.0,1,Good,8844000.0
+Jaipur,Tier-2 City,Prime City Center,606.0,1,1.0,41.0,1,Average,3260000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1485.0,1,1.0,26.0,0,Good,3391000.0
+Udupi,Tier-2 City,Developing Suburb,2008.0,3,2.0,32.0,1,Poor,2554000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,2503.0,4,3.0,39.0,1,Average,10032000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1443.0,3,2.0,13.0,1,Poor,3629000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,2266.0,3,2.0,7.0,1,Good,5766000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,2529.0,4,3.0,46.0,1,Average,10773000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1450.0,2,3.0,15.0,2,Good,4910000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1360.0,1,1.0,42.0,1,Good,3450000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1555.0,3,2.0,,1,Average,7504000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,1607.0,3,2.0,25.0,1,Good,2245000.0
+Indore,Tier-2 City,IT / Airport Corridor,2217.0,4,3.0,27.0,1,Good,7956000.0
+Pune,Tier-1 Metro,Prime City Center,1248.0,1,1.0,31.0,0,,5188000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,2450.0,4,,40.0,0,Average,17727000.0
+Udupi,Tier-2 City,Prime City Center,1234.0,2,2.0,40.0,2,Good,4609000.0
+Mumbai,Tier-1 Metro,Developing Suburb,992.0,2,3.0,45.0,2,Average,5576000.0
+Indore,Tier-2 City,Posh Residential Area,1922.0,4,3.0,33.0,1,Good,7970000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2290.0,4,3.0,16.0,2,Average,5220000.0
+Indore,Tier-2 City,IT / Airport Corridor,1743.0,2,2.0,6.0,0,Average,5923000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1876.0,4,3.0,33.0,3,Average,4944000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2666.0,5,4.0,42.0,0,Average,7387000.0
+Kochi,Tier-2 City,Posh Residential Area,2297.0,4,4.0,36.0,2,Good,9400000.0
+Lucknow,Tier-2 City,Posh Residential Area,1666.0,3,3.0,7.0,0,Average,6798000.0
+Surat,Tier-2 City,Posh Residential Area,1426.0,3,3.0,42.0,2,Good,5654000.0
+Surat,Tier-2 City,Developing Suburb,2219.0,4,4.0,18.0,1,Excellent,7586000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,2081.0,3,3.0,36.0,0,Good,7247000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1868.0,2,2.0,42.0,2,Good,3159000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1480.0,3,2.0,15.0,0,,3995000.0
+Belagavi,Tier-2 City,Developing Suburb,1610.0,2,2.0,11.0,2,Average,3227000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1573.0,3,2.0,32.0,2,Good,3803000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1489.0,2,3.0,28.0,1,Average,5953000.0
+Chennai,Tier-1 Metro,Developing Suburb,1337.0,1,1.0,25.0,1,Good,5285000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1788.0,3,2.0,13.0,0,Average,4690000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1314.0,2,3.0,30.0,2,Good,6928000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1742.0,4,3.0,35.0,1,Excellent,5864000.0
+Goa,Tier-2 City,IT / Airport Corridor,600.0,2,2.0,22.0,2,Excellent,5258000.0
+Kolkata,Tier-1 Metro,Prime City Center,1338.0,2,3.0,30.0,3,Good,9182000.0
+Mysuru,Tier-2 City,Posh Residential Area,,4,4.0,37.0,1,Good,7172000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1182.0,1,1.0,19.0,3,Good,7131000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1958.0,3,3.0,29.0,2,Good,4618000.0
+Nagpur,Tier-2 City,Developing Suburb,1225.0,2,3.0,29.0,1,Average,3086000.0
+Mysuru,Tier-2 City,Developing Suburb,2053.0,4,4.0,2.0,1,Average,5053000.0
+Goa,Tier-2 City,Outskirts / Rural Land,1496.0,2,3.0,15.0,2,Average,3921000.0
+Udupi,Tier-2 City,Posh Residential Area,1475.0,1,1.0,33.0,1,Excellent,5184000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1678.0,4,3.0,31.0,0,Average,12726000.0
+Belagavi,Tier-2 City,Posh Residential Area,951.0,1,1.0,29.0,1,Good,3256000.0
+Surat,Tier-2 City,IT / Airport Corridor,2155.0,4,3.0,31.0,2,Good,7704000.0
+Kolkata,Tier-1 Metro,Developing Suburb,2328.0,4,3.0,30.0,2,Good,7976000.0
+Indore,Tier-2 City,Posh Residential Area,1463.0,2,2.0,40.0,2,Good,5902000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1923.0,3,2.0,35.0,1,Average,5019000.0
+Surat,Tier-2 City,Posh Residential Area,2055.0,3,2.0,13.0,2,Good,9057000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1603.0,4,,37.0,3,Good,10374000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1074.0,2,3.0,42.0,0,Average,3235000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2479.0,3,2.0,26.0,0,Average,7112000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1446.0,3,2.0,44.0,2,Good,7305000.0
+Mysuru,Tier-2 City,Posh Residential Area,1333.0,3,2.0,28.0,2,Good,5143000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,2502.0,3,2.0,2.0,2,Poor,10668000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,,3,3.0,3.0,3,Good,12557000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1784.0,4,3.0,12.0,2,Good,20073000.0
+Pune,Tier-1 Metro,Posh Residential Area,1145.0,3,2.0,41.0,1,Average,5819000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2067.0,4,3.0,33.0,2,Excellent,6009000.0
+Kochi,Tier-2 City,IT / Airport Corridor,3156.0,5,4.0,43.0,2,,10049000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,2108.0,4,3.0,2.0,3,Good,9831000.0
+Davanagere,Tier-3 Town,Prime City Center,1908.0,3,2.0,29.0,1,Good,5903000.0
+Mysuru,Tier-2 City,Developing Suburb,2025.0,4,3.0,18.0,2,Average,4460000.0
+Indore,Tier-2 City,Posh Residential Area,1479.0,2,3.0,12.0,2,Average,6097000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1474.0,1,1.0,9.0,1,Average,11921000.0
+Kochi,Tier-2 City,Developing Suburb,1468.0,2,2.0,31.0,1,Average,3523000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1351.0,2,2.0,27.0,2,Average,8903000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1467.0,3,2.0,23.0,1,Excellent,6716000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1464.0,3,2.0,12.0,2,Good,6347000.0
+Surat,Tier-2 City,Posh Residential Area,1523.0,3,2.0,3.0,2,Good,8305000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1508.0,3,3.0,28.0,1,Excellent,9707000.0
+Nagpur,Tier-2 City,Posh Residential Area,1776.0,2,2.0,43.0,3,Good,6382000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1691.0,4,4.0,14.0,2,Average,2804000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1737.0,3,2.0,,1,Average,3030000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,2442.0,3,3.0,34.0,1,Good,11282000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1690.0,3,2.0,2.0,3,Good,6021000.0
+Lucknow,Tier-2 City,Developing Suburb,2800.0,5,5.0,17.0,1,Average,6542000.0
+Coimbatore,Tier-2 City,Prime City Center,1833.0,3,2.0,13.0,1,Good,9680000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1417.0,1,2.0,17.0,1,Poor,3072000.0
+Surat,Tier-2 City,IT / Airport Corridor,2352.0,4,4.0,23.0,1,Good,8633000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1609.0,4,3.0,3.0,1,Good,3582000.0
+Ballari,Tier-3 Town,Posh Residential Area,600.0,2,2.0,14.0,3,Good,2967000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1648.0,3,3.0,6.0,2,Excellent,6329000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1520.0,4,3.0,37.0,1,Good,6589000.0
+Goa,Tier-2 City,IT / Airport Corridor,2485.0,3,2.0,29.0,1,Excellent,13098000.0
+Surat,Tier-2 City,Posh Residential Area,1183.0,3,3.0,28.0,2,Excellent,6879000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1477.0,2,2.0,40.0,0,Good,4854000.0
+Mumbai,Tier-1 Metro,Developing Suburb,2309.0,4,3.0,28.0,2,Good,14702000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1855.0,3,2.0,23.0,2,Poor,2153000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1561.0,3,3.0,32.0,2,Average,6491000.0
+Goa,Tier-2 City,Developing Suburb,1257.0,2,2.0,6.0,1,Good,5722000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1833.0,2,2.0,5.0,1,Average,4272000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1635.0,4,3.0,24.0,0,Average,13588000.0
+Indore,Tier-2 City,Prime City Center,1251.0,3,3.0,43.0,1,Excellent,7162000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,1278.0,2,2.0,9.0,1,Excellent,4399000.0
+Ballari,Tier-3 Town,Prime City Center,1226.0,2,2.0,43.0,3,Good,3938000.0
+Jaipur,Tier-2 City,Posh Residential Area,1134.0,1,1.0,42.0,2,Average,4023000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,2136.0,4,4.0,6.0,3,Poor,6189000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,2066.0,3,3.0,3.0,2,Poor,5052000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,2137.0,5,4.0,24.0,0,Average,9445000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1652.0,3,2.0,7.0,2,Poor,8722000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1524.0,3,3.0,10.0,0,Poor,9496000.0
+Mumbai,Tier-1 Metro,Prime City Center,1533.0,3,2.0,36.0,1,Excellent,21056000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,2181.0,4,3.0,36.0,2,Good,11235000.0
+Kochi,Tier-2 City,Developing Suburb,704.0,1,2.0,34.0,2,Average,2261000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1382.0,3,3.0,33.0,2,Average,6689000.0
+Goa,Tier-2 City,IT / Airport Corridor,1189.0,2,2.0,39.0,0,Good,5682000.0
+Kolkata,Tier-1 Metro,Developing Suburb,2357.0,5,4.0,22.0,0,Poor,5559000.0
+Goa,Tier-2 City,Prime City Center,1402.0,1,1.0,29.0,0,Excellent,10516000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,799.0,1,1.0,3.0,0,Average,4887000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1766.0,3,3.0,3.0,1,Average,3515000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,1458.0,2,3.0,29.0,2,Average,9366000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1360.0,2,3.0,37.0,2,Poor,8505000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1307.0,3,2.0,40.0,1,Good,4308000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1286.0,1,1.0,3.0,2,Good,4401000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,2018.0,3,2.0,33.0,1,Good,4615000.0
+Ballari,Tier-3 Town,Prime City Center,1766.0,3,2.0,32.0,3,Average,4691000.0
+Chennai,Tier-1 Metro,Prime City Center,1547.0,4,4.0,31.0,1,Good,11696000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1079.0,2,2.0,45.0,2,Good,9329000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1562.0,2,2.0,17.0,3,Excellent,3772000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1786.0,3,2.0,17.0,2,Average,5589000.0
+Davanagere,Tier-3 Town,Prime City Center,1805.0,2,3.0,29.0,0,Average,4786000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1734.0,4,4.0,16.0,2,Good,14469000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1170.0,2,3.0,3.0,0,Good,9765000.0
+Bengaluru,Tier-1 Metro,Prime City Center,600.0,1,,34.0,0,Average,5340000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2586.0,5,4.0,27.0,0,Average,12840000.0
+Surat,Tier-2 City,Outskirts / Rural Land,969.0,2,,12.0,3,Average,2309000.0
+Nagpur,Tier-2 City,Posh Residential Area,628.0,1,1.0,24.0,3,Excellent,4209000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1718.0,2,2.0,5.0,1,Average,7548000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,762.0,1,1.0,14.0,1,Excellent,4730000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1232.0,2,2.0,9.0,3,Good,9173000.0
+Shivamogga,Tier-3 Town,Prime City Center,1935.0,3,2.0,12.0,1,Excellent,8197000.0
+Nagpur,Tier-2 City,Posh Residential Area,2572.0,4,3.0,11.0,1,Good,10979000.0
+Kolkata,Tier-1 Metro,Developing Suburb,,2,2.0,27.0,1,Average,5368000.0
+Goa,Tier-2 City,Developing Suburb,1422.0,2,2.0,44.0,2,Excellent,5399000.0
+Surat,Tier-2 City,Developing Suburb,1623.0,4,3.0,39.0,1,Average,3682000.0
+Surat,Tier-2 City,Prime City Center,710.0,1,1.0,7.0,2,Excellent,5844000.0
+Kochi,Tier-2 City,Developing Suburb,1416.0,2,,15.0,1,Good,4469000.0
+Coimbatore,Tier-2 City,Outskirts / Rural Land,1416.0,1,2.0,18.0,1,Poor,1756000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1730.0,4,4.0,40.0,1,Good,4968000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,2660.0,5,4.0,45.0,0,Excellent,6785000.0
+Mangaluru,Tier-2 City,Developing Suburb,643.0,1,1.0,26.0,1,Poor,1199000.0
+Belagavi,Tier-2 City,Developing Suburb,1438.0,2,2.0,41.0,0,Good,2658000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,697.0,1,2.0,19.0,2,Good,4996000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1388.0,3,3.0,5.0,1,Good,10517000.0
+Shivamogga,Tier-3 Town,Prime City Center,,2,2.0,11.0,2,Average,4204000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,,2,2.0,15.0,3,Average,4809000.0
+Coimbatore,Tier-2 City,Posh Residential Area,2125.0,4,3.0,2.0,2,Poor,6527000.0
+Surat,Tier-2 City,Developing Suburb,1783.0,4,3.0,,3,Good,6277000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,2064.0,3,2.0,1.0,2,Average,4112000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1374.0,2,2.0,38.0,1,Excellent,5763000.0
+Coimbatore,Tier-2 City,Prime City Center,1613.0,3,2.0,36.0,3,Poor,4837000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,2479.0,4,3.0,24.0,2,Good,13386000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1649.0,2,3.0,36.0,2,Poor,3671000.0
+Davanagere,Tier-3 Town,Developing Suburb,2070.0,3,3.0,45.0,2,Average,2805000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1329.0,1,1.0,44.0,2,Average,5362000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,2022.0,2,2.0,36.0,0,Average,2696000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1365.0,3,2.0,12.0,2,Good,6072000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,664.0,1,1.0,32.0,0,Excellent,971000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1646.0,2,2.0,4.0,1,Good,2843000.0
+Pune,Tier-1 Metro,Posh Residential Area,,2,2.0,36.0,2,Excellent,9288000.0
+Indore,Tier-2 City,Developing Suburb,,1,2.0,16.0,1,,3218000.0
+Indore,Tier-2 City,Posh Residential Area,1750.0,2,2.0,19.0,0,Good,7308000.0
+Belagavi,Tier-2 City,Posh Residential Area,1185.0,2,2.0,19.0,2,,4423000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,3258.0,4,3.0,15.0,2,Good,12007000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,888.0,2,2.0,22.0,2,Poor,2006000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1019.0,2,2.0,27.0,1,Good,2752000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,2102.0,3,,19.0,3,Poor,6431000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1581.0,3,3.0,22.0,0,Good,15072000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2092.0,4,3.0,,2,Good,19872000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1848.0,3,2.0,28.0,0,Poor,2682000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1347.0,3,3.0,19.0,1,,3235000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,933.0,2,,46.0,2,Excellent,3112000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,2207.0,5,5.0,42.0,2,Good,7516000.0
+Goa,Tier-2 City,Prime City Center,980.0,2,2.0,37.0,0,Average,5860000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1941.0,3,2.0,5.0,1,Good,13651000.0
+Kolkata,Tier-1 Metro,Prime City Center,2128.0,3,2.0,1.0,1,Good,15474000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1584.0,4,3.0,13.0,1,Good,9854000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1492.0,2,3.0,11.0,2,Excellent,6859000.0
+Goa,Tier-2 City,IT / Airport Corridor,1138.0,1,1.0,45.0,1,Good,5294000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1891.0,3,2.0,29.0,1,Average,8591000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,600.0,1,,34.0,1,Good,2794000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2022.0,2,3.0,42.0,1,Excellent,4271000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,1712.0,3,2.0,27.0,2,Average,3091000.0
+Indore,Tier-2 City,Developing Suburb,1534.0,4,,45.0,2,Average,3630000.0
+Ballari,Tier-3 Town,Prime City Center,1776.0,2,2.0,36.0,0,Average,4382000.0
+Surat,Tier-2 City,Prime City Center,936.0,3,2.0,17.0,0,Good,6094000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,600.0,1,1.0,15.0,2,Good,2365000.0
+Ballari,Tier-3 Town,Posh Residential Area,1894.0,4,3.0,15.0,1,Good,5903000.0
+Goa,Tier-2 City,IT / Airport Corridor,2335.0,3,2.0,9.0,1,Excellent,14159000.0
+Belagavi,Tier-2 City,Posh Residential Area,746.0,1,1.0,19.0,1,Good,3134000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1103.0,1,1.0,37.0,1,Average,3011000.0
+Mangaluru,Tier-2 City,Developing Suburb,2041.0,4,3.0,25.0,0,Average,4258000.0
+Belagavi,Tier-2 City,Developing Suburb,1837.0,4,3.0,30.0,2,Average,3335000.0
+Indore,Tier-2 City,IT / Airport Corridor,3191.0,5,4.0,25.0,2,Average,9374000.0
+Kolkata,Tier-1 Metro,Developing Suburb,2209.0,4,4.0,4.0,2,Good,9326000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,2084.0,2,2.0,28.0,1,Excellent,16626000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1253.0,2,3.0,30.0,2,Average,3760000.0
+Mangaluru,Tier-2 City,Prime City Center,1923.0,3,2.0,23.0,3,Good,8762000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,2428.0,4,3.0,11.0,2,Good,7306000.0
+Mangaluru,Tier-2 City,Developing Suburb,1565.0,2,2.0,15.0,1,Average,3476000.0
+Ballari,Tier-3 Town,Posh Residential Area,1589.0,2,2.0,1.0,2,Average,4465000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1724.0,2,2.0,11.0,1,Average,5952000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1304.0,2,2.0,19.0,2,Poor,3000000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1790.0,3,2.0,33.0,1,Excellent,16540000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1777.0,4,3.0,11.0,2,Poor,12450000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2420.0,5,5.0,41.0,2,Average,4765000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1552.0,3,3.0,38.0,1,Good,3970000.0
+Chennai,Tier-1 Metro,Developing Suburb,2001.0,4,3.0,26.0,0,Excellent,9142000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1567.0,3,2.0,35.0,1,Average,5750000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1983.0,3,3.0,17.0,0,Average,16036000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1520.0,2,,16.0,1,Poor,3185000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1948.0,2,2.0,7.0,1,Average,17809000.0
+Udupi,Tier-2 City,Developing Suburb,2029.0,2,2.0,43.0,1,Average,3033000.0
+Indore,Tier-2 City,Posh Residential Area,1095.0,1,2.0,16.0,3,Good,5620000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,2223.0,3,3.0,20.0,1,Average,4841000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1563.0,4,3.0,22.0,1,Poor,2280000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1406.0,3,2.0,42.0,0,Good,6959000.0
+Shivamogga,Tier-3 Town,Prime City Center,1281.0,1,2.0,41.0,1,Average,3412000.0
+Jaipur,Tier-2 City,Developing Suburb,1805.0,3,3.0,42.0,1,Average,3790000.0
+Ballari,Tier-3 Town,Developing Suburb,,4,4.0,20.0,2,Average,3184000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1843.0,3,3.0,39.0,1,Excellent,7437000.0
+Pune,Tier-1 Metro,Posh Residential Area,1853.0,3,,38.0,2,Average,8446000.0
+Ballari,Tier-3 Town,Developing Suburb,1966.0,3,3.0,32.0,2,Excellent,4047000.0
+Chennai,Tier-1 Metro,Posh Residential Area,3094.0,5,4.0,11.0,0,Good,19032000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1671.0,2,3.0,6.0,1,Poor,1737000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,,2,2.0,40.0,1,Excellent,12682000.0
+Pune,Tier-1 Metro,Prime City Center,600.0,2,3.0,15.0,2,Average,5817000.0
+Davanagere,Tier-3 Town,Developing Suburb,1028.0,2,2.0,39.0,1,Poor,1459000.0
+Jaipur,Tier-2 City,Posh Residential Area,2292.0,4,3.0,32.0,2,Good,9236000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2024.0,3,2.0,10.0,2,Good,7849000.0
+Lucknow,Tier-2 City,Prime City Center,948.0,2,2.0,28.0,2,Good,5574000.0
+Mumbai,Tier-1 Metro,Prime City Center,2931.0,5,5.0,8.0,1,Average,32166000.0
+Goa,Tier-2 City,IT / Airport Corridor,1820.0,4,4.0,41.0,0,Average,6953000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1889.0,3,2.0,28.0,2,Good,9848000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2817.0,5,4.0,19.0,2,Average,8833000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,2555.0,4,4.0,30.0,3,Average,9168000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,2056.0,3,3.0,5.0,3,Poor,4218000.0
+Hyderabad,Tier-1 Metro,Prime City Center,2081.0,4,4.0,28.0,2,Average,12397000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,2130.0,4,,16.0,2,Excellent,9240000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1525.0,3,3.0,36.0,2,Average,4323000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1799.0,4,3.0,32.0,1,Excellent,4779000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1949.0,3,3.0,37.0,2,Average,4276000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1584.0,3,2.0,4.0,1,Good,10174000.0
+Belagavi,Tier-2 City,Posh Residential Area,1148.0,2,3.0,24.0,1,Average,3528000.0
+Goa,Tier-2 City,Developing Suburb,1512.0,3,3.0,44.0,2,Average,4577000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1136.0,2,2.0,44.0,1,Average,6543000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1683.0,3,2.0,29.0,1,Average,4758000.0
+Kolkata,Tier-1 Metro,Developing Suburb,724.0,2,2.0,22.0,1,Good,3439000.0
+Mysuru,Tier-2 City,Developing Suburb,1827.0,2,2.0,4.0,2,Excellent,5677000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,802.0,2,2.0,27.0,2,Good,6372000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1440.0,3,3.0,18.0,1,Average,14143000.0
+Jaipur,Tier-2 City,Prime City Center,1912.0,3,2.0,25.0,1,Poor,5975000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,2061.0,4,3.0,32.0,1,Average,4562000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,2000.0,4,4.0,8.0,0,Good,4232000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1816.0,2,,37.0,1,Good,5264000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1068.0,3,2.0,26.0,2,Excellent,4114000.0
+Kochi,Tier-2 City,Prime City Center,2160.0,3,3.0,18.0,1,Poor,6938000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1080.0,2,2.0,15.0,1,Good,9480000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,2219.0,3,,37.0,0,Average,8874000.0
+Lucknow,Tier-2 City,Posh Residential Area,1976.0,3,2.0,34.0,1,Good,7503000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2357.0,4,3.0,24.0,0,Good,8164000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1663.0,2,2.0,24.0,2,Good,4593000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1224.0,2,3.0,16.0,1,Good,4223000.0
+Mangaluru,Tier-2 City,Prime City Center,978.0,2,3.0,43.0,2,Average,3855000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1036.0,2,2.0,44.0,2,Good,10209000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,799.0,1,1.0,26.0,1,Average,8644000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2140.0,4,3.0,45.0,1,Good,6461000.0
+Indore,Tier-2 City,Developing Suburb,2205.0,4,4.0,43.0,2,Average,4488000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1938.0,3,3.0,46.0,0,Good,8482000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1633.0,2,2.0,32.0,2,Excellent,10158000.0
+Shivamogga,Tier-3 Town,Developing Suburb,2722.0,5,4.0,14.0,3,Excellent,6670000.0
+Goa,Tier-2 City,Prime City Center,1599.0,3,2.0,41.0,1,Good,9841000.0
+Goa,Tier-2 City,Posh Residential Area,1765.0,3,2.0,40.0,2,Good,9244000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1625.0,3,2.0,,2,Good,7476000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1474.0,2,2.0,3.0,1,Good,4980000.0
+Lucknow,Tier-2 City,Posh Residential Area,1978.0,3,2.0,46.0,2,Excellent,7925000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,1321.0,1,1.0,8.0,1,Average,2187000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1286.0,1,1.0,28.0,1,Excellent,6759000.0
+Belagavi,Tier-2 City,Posh Residential Area,2004.0,2,2.0,2.0,2,Excellent,8228000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1391.0,1,2.0,21.0,2,Good,3568000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1719.0,2,3.0,3.0,3,Average,4450000.0
+Ballari,Tier-3 Town,Posh Residential Area,1473.0,1,2.0,35.0,1,Average,3200000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1644.0,3,3.0,25.0,1,Excellent,20201000.0
+Ballari,Tier-3 Town,Posh Residential Area,1300.0,1,1.0,34.0,1,Average,2836000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1317.0,2,2.0,19.0,0,Excellent,4605000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,1224.0,2,3.0,33.0,1,Average,4183000.0
+Mangaluru,Tier-2 City,Developing Suburb,,3,2.0,25.0,1,Average,4277000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1739.0,2,2.0,17.0,1,Excellent,7142000.0
+Hyderabad,Tier-1 Metro,Prime City Center,2128.0,3,2.0,3.0,1,Good,17376000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2183.0,4,3.0,27.0,1,Good,11141000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1411.0,2,2.0,3.0,3,Good,9108000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,2108.0,4,3.0,20.0,2,Average,5182000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1643.0,4,4.0,9.0,0,Good,9033000.0
+Lucknow,Tier-2 City,Posh Residential Area,1567.0,4,3.0,5.0,2,Average,6823000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,2301.0,5,,6.0,2,Excellent,7814000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1938.0,4,3.0,13.0,2,Excellent,18201000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1467.0,2,3.0,8.0,1,Average,4484000.0
+Mysuru,Tier-2 City,Posh Residential Area,1904.0,2,2.0,6.0,1,Good,7352000.0
+Nagpur,Tier-2 City,Posh Residential Area,992.0,2,2.0,3.0,2,Good,5615000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,1779.0,2,2.0,10.0,1,Average,2694000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,870.0,1,1.0,46.0,3,Excellent,7742000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1138.0,1,1.0,32.0,2,Poor,2053000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1954.0,3,2.0,15.0,3,Average,11337000.0
+Lucknow,Tier-2 City,Prime City Center,600.0,2,2.0,39.0,1,Good,3894000.0
+Goa,Tier-2 City,Outskirts / Rural Land,,3,2.0,14.0,1,Good,6366000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,2084.0,3,3.0,29.0,1,Good,10570000.0
+Mumbai,Tier-1 Metro,Developing Suburb,,1,2.0,2.0,3,Good,6634000.0
+Hyderabad,Tier-1 Metro,Prime City Center,2897.0,5,4.0,18.0,1,Good,20962000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,3041.0,5,4.0,15.0,2,Good,31108000.0
+Nagpur,Tier-2 City,Posh Residential Area,1556.0,2,3.0,14.0,1,Poor,4338000.0
+Udupi,Tier-2 City,Developing Suburb,1168.0,3,2.0,42.0,1,Average,2252000.0
+Lucknow,Tier-2 City,Prime City Center,2527.0,4,3.0,29.0,1,Average,9255000.0
+Belagavi,Tier-2 City,Posh Residential Area,1471.0,2,2.0,37.0,1,Average,3650000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,1734.0,3,2.0,11.0,2,Good,2774000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,2283.0,3,2.0,14.0,0,Average,8874000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1570.0,3,2.0,24.0,2,Average,7664000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1525.0,3,2.0,7.0,2,Average,13062000.0
+Mangaluru,Tier-2 City,Outskirts / Rural Land,988.0,2,2.0,42.0,2,Excellent,2398000.0
+Mumbai,Tier-1 Metro,Prime City Center,1322.0,3,3.0,13.0,2,Excellent,23014000.0
+Lucknow,Tier-2 City,Developing Suburb,1514.0,3,2.0,23.0,1,Good,4312000.0
+Indore,Tier-2 City,Developing Suburb,1006.0,3,2.0,30.0,1,Excellent,3613000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1053.0,2,2.0,16.0,2,Good,4474000.0
+Davanagere,Tier-3 Town,Developing Suburb,1667.0,2,2.0,40.0,1,Good,2735000.0
+Shivamogga,Tier-3 Town,Prime City Center,688.0,1,1.0,30.0,1,Poor,1674000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1193.0,3,2.0,19.0,0,Good,3986000.0
+Nagpur,Tier-2 City,Developing Suburb,2661.0,3,2.0,9.0,2,Good,6999000.0
+Pune,Tier-1 Metro,Developing Suburb,1470.0,2,2.0,25.0,1,,5500000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1405.0,2,2.0,32.0,1,Good,7322000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1468.0,2,2.0,10.0,0,Good,6218000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1476.0,2,3.0,32.0,3,Good,5836000.0
+Davanagere,Tier-3 Town,Prime City Center,1949.0,2,2.0,22.0,1,Excellent,7554000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1913.0,2,2.0,26.0,2,Average,9696000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1447.0,2,2.0,9.0,2,Good,14234000.0
+Udupi,Tier-2 City,Posh Residential Area,1539.0,4,3.0,45.0,2,Average,4095000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2333.0,3,3.0,,1,Good,23551000.0
+Surat,Tier-2 City,Posh Residential Area,865.0,1,1.0,15.0,2,Good,4676000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1620.0,4,3.0,26.0,1,Poor,11102000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1720.0,4,3.0,43.0,1,Good,8093000.0
+Lucknow,Tier-2 City,Developing Suburb,1246.0,3,2.0,3.0,2,Average,4071000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1590.0,4,3.0,28.0,2,Good,5647000.0
+Hyderabad,Tier-1 Metro,Outskirts / Rural Land,1176.0,1,1.0,45.0,2,Average,2323000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1981.0,3,2.0,21.0,2,Good,5943000.0
+Mangaluru,Tier-2 City,Prime City Center,,3,3.0,13.0,1,Average,4914000.0
+Mangaluru,Tier-2 City,Developing Suburb,2202.0,4,3.0,33.0,3,Good,5257000.0
+Indore,Tier-2 City,IT / Airport Corridor,1612.0,3,2.0,32.0,0,Average,4783000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1417.0,2,3.0,27.0,2,Excellent,6399000.0
+Udupi,Tier-2 City,Posh Residential Area,1128.0,1,2.0,13.0,1,Excellent,4973000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2186.0,4,3.0,11.0,1,Excellent,14704000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1311.0,3,2.0,28.0,1,Good,9950000.0
+Goa,Tier-2 City,IT / Airport Corridor,1043.0,1,2.0,38.0,1,Good,5232000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,2197.0,3,2.0,40.0,1,Average,8447000.0
+Ballari,Tier-3 Town,Developing Suburb,1180.0,3,2.0,17.0,1,Average,2320000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1601.0,3,3.0,34.0,0,Average,4464000.0
+Nagpur,Tier-2 City,Developing Suburb,2076.0,4,3.0,20.0,2,Good,5805000.0
+Udupi,Tier-2 City,Prime City Center,1732.0,3,2.0,3.0,0,Excellent,8831000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,,5,4.0,12.0,1,Average,16536000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1216.0,2,2.0,34.0,0,,9453000.0
+Belagavi,Tier-2 City,Posh Residential Area,1541.0,4,4.0,32.0,1,Good,5334000.0
+Udupi,Tier-2 City,Prime City Center,1581.0,3,2.0,1.0,2,Good,7405000.0
+Shivamogga,Tier-3 Town,Prime City Center,1973.0,3,3.0,38.0,3,Average,5186000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2320.0,4,3.0,2.0,0,Poor,16744000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1688.0,3,2.0,24.0,2,Good,5928000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1578.0,3,2.0,11.0,2,Good,5942000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,879.0,2,3.0,7.0,1,Average,1676000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1708.0,2,3.0,44.0,2,Good,5863000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1312.0,2,2.0,13.0,1,Excellent,4565000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1972.0,3,2.0,28.0,1,Good,14061000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1437.0,2,2.0,19.0,1,Excellent,8185000.0
+Nagpur,Tier-2 City,Prime City Center,1525.0,3,3.0,24.0,0,Average,6425000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,891.0,2,2.0,7.0,2,Average,1642000.0
+Mysuru,Tier-2 City,Developing Suburb,708.0,2,2.0,2.0,1,Good,2622000.0
+Surat,Tier-2 City,Posh Residential Area,2618.0,4,3.0,40.0,1,Average,7792000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,1717.0,2,2.0,6.0,1,,1719000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1860.0,2,2.0,35.0,2,,2794000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1176.0,3,2.0,33.0,2,Average,5505000.0
+Kochi,Tier-2 City,Prime City Center,2105.0,4,4.0,1.0,2,Average,10877000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,2011.0,3,,32.0,1,Average,11504000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1233.0,2,2.0,44.0,2,Average,3502000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1099.0,1,1.0,32.0,1,Poor,3588000.0
+Mumbai,Tier-1 Metro,Prime City Center,1269.0,3,2.0,23.0,0,Good,16983000.0
+Goa,Tier-2 City,Developing Suburb,1635.0,2,3.0,1.0,1,Good,7080000.0
+Jaipur,Tier-2 City,Prime City Center,1737.0,2,2.0,39.0,1,Good,7821000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1670.0,4,3.0,42.0,2,Average,3670000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,2325.0,4,3.0,43.0,3,Average,3297000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,1278.0,2,2.0,33.0,2,Good,3327000.0
+Kochi,Tier-2 City,Posh Residential Area,1085.0,2,2.0,31.0,1,Good,5271000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1650.0,4,3.0,27.0,1,Good,3503000.0
+Bengaluru,Tier-1 Metro,Prime City Center,770.0,2,2.0,23.0,0,Average,6887000.0
+Mysuru,Tier-2 City,Prime City Center,2012.0,3,3.0,41.0,2,Excellent,8672000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1701.0,3,2.0,16.0,2,Average,3721000.0
+Ballari,Tier-3 Town,Posh Residential Area,1474.0,2,2.0,41.0,3,Average,3366000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1445.0,1,2.0,12.0,1,Good,6495000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,2123.0,3,2.0,32.0,2,Good,9619000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,2107.0,3,2.0,18.0,2,Average,4920000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,,3,2.0,44.0,2,Average,7100000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1958.0,2,2.0,,2,Good,6284000.0
+Belagavi,Tier-2 City,Developing Suburb,2099.0,3,2.0,44.0,2,Average,3114000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1824.0,3,2.0,19.0,2,Average,14584000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1543.0,3,3.0,37.0,2,Average,6801000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1848.0,4,3.0,14.0,1,Good,7405000.0
+Lucknow,Tier-2 City,Prime City Center,1110.0,2,2.0,31.0,0,Poor,3426000.0
+Nagpur,Tier-2 City,Prime City Center,1687.0,3,2.0,37.0,0,Excellent,8680000.0
+Indore,Tier-2 City,Developing Suburb,1529.0,3,2.0,14.0,1,Good,4852000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1447.0,2,2.0,11.0,2,Excellent,6378000.0
+Shivamogga,Tier-3 Town,Prime City Center,752.0,2,2.0,44.0,0,Excellent,3245000.0
+Surat,Tier-2 City,Developing Suburb,1116.0,2,,42.0,1,Average,2660000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,1397.0,1,2.0,35.0,1,Average,8335000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,2115.0,3,2.0,3.0,2,Average,15029000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1799.0,4,4.0,34.0,1,Average,4424000.0
+Davanagere,Tier-3 Town,Posh Residential Area,2139.0,4,4.0,23.0,0,Good,6167000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,2296.0,4,3.0,,1,Average,7506000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1821.0,3,3.0,15.0,1,Average,5347000.0
+Davanagere,Tier-3 Town,Developing Suburb,1723.0,3,3.0,31.0,2,Average,2885000.0
+Davanagere,Tier-3 Town,Developing Suburb,1144.0,2,2.0,15.0,1,Excellent,3029000.0
+Mangaluru,Tier-2 City,Developing Suburb,2683.0,5,5.0,2.0,2,Average,6608000.0
+Belagavi,Tier-2 City,Developing Suburb,913.0,1,1.0,10.0,2,Poor,1519000.0
+Kochi,Tier-2 City,Posh Residential Area,1712.0,3,2.0,11.0,3,Poor,5439000.0
+Pune,Tier-1 Metro,Developing Suburb,2083.0,2,3.0,26.0,1,Excellent,8754000.0
+Surat,Tier-2 City,Posh Residential Area,2090.0,3,2.0,35.0,1,Good,8168000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1049.0,2,2.0,,0,Average,2610000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,1432.0,2,2.0,26.0,1,Average,4590000.0
+Chennai,Tier-1 Metro,Prime City Center,1235.0,1,2.0,4.0,2,Average,9340000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,620.0,2,3.0,41.0,0,Average,6521000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,1718.0,4,3.0,38.0,1,Excellent,4815000.0
+Udupi,Tier-2 City,Posh Residential Area,1277.0,2,3.0,46.0,2,Good,3988000.0
+Indore,Tier-2 City,Prime City Center,2433.0,4,,35.0,2,Average,9418000.0
+Indore,Tier-2 City,Posh Residential Area,,2,2.0,33.0,0,Excellent,8577000.0
+Chennai,Tier-1 Metro,Developing Suburb,1672.0,3,2.0,41.0,0,Average,4888000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1404.0,1,2.0,46.0,0,,6074000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1710.0,2,2.0,25.0,3,Excellent,7950000.0
+Pune,Tier-1 Metro,Posh Residential Area,1517.0,4,3.0,13.0,2,Average,8971000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1686.0,3,3.0,36.0,2,Good,6024000.0
+Belagavi,Tier-2 City,Posh Residential Area,2639.0,5,5.0,,3,Average,6285000.0
+Surat,Tier-2 City,Developing Suburb,1096.0,2,2.0,5.0,1,,3381000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1562.0,2,2.0,41.0,1,Average,7811000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,2017.0,4,4.0,41.0,1,Average,4561000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1442.0,1,2.0,27.0,2,Good,8974000.0
+Belagavi,Tier-2 City,Prime City Center,2472.0,4,3.0,26.0,2,Excellent,10118000.0
+Lucknow,Tier-2 City,Posh Residential Area,2003.0,3,3.0,45.0,1,,7113000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1276.0,3,3.0,21.0,1,Excellent,7244000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1756.0,4,4.0,16.0,3,Good,6601000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1284.0,1,2.0,,0,Average,4743000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1236.0,1,1.0,15.0,2,Average,4034000.0
+Mangaluru,Tier-2 City,Prime City Center,1577.0,3,2.0,37.0,1,Average,5601000.0
+Ballari,Tier-3 Town,Prime City Center,2307.0,5,4.0,24.0,1,Good,7522000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2038.0,3,2.0,41.0,1,Excellent,4368000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1638.0,3,3.0,24.0,2,,4459000.0
+Chennai,Tier-1 Metro,Developing Suburb,2056.0,4,4.0,19.0,2,Good,8743000.0
+Udupi,Tier-2 City,Developing Suburb,1790.0,4,3.0,17.0,1,Good,4249000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1042.0,3,2.0,33.0,2,Good,3247000.0
+Goa,Tier-2 City,Developing Suburb,1575.0,3,2.0,10.0,2,Average,5633000.0
+Indore,Tier-2 City,Posh Residential Area,1612.0,3,2.0,15.0,2,Average,6319000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,2046.0,3,2.0,13.0,1,Poor,2012000.0
+Mumbai,Tier-1 Metro,Prime City Center,1355.0,1,1.0,6.0,2,Average,16805000.0
+Mumbai,Tier-1 Metro,Prime City Center,1175.0,1,1.0,3.0,1,Poor,11191000.0
+Surat,Tier-2 City,Developing Suburb,1626.0,4,3.0,25.0,1,Good,4779000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,1314.0,1,1.0,16.0,0,Average,4204000.0
+Davanagere,Tier-3 Town,Developing Suburb,1482.0,2,3.0,40.0,1,Excellent,3138000.0
+Lucknow,Tier-2 City,Prime City Center,1608.0,3,2.0,6.0,2,Good,9056000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1451.0,2,2.0,26.0,1,Good,3981000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,2151.0,3,2.0,31.0,1,Average,3766000.0
+Coimbatore,Tier-2 City,Posh Residential Area,2385.0,5,4.0,27.0,2,Good,9845000.0
+Udupi,Tier-2 City,Developing Suburb,2099.0,2,3.0,4.0,2,Excellent,5773000.0
+Mumbai,Tier-1 Metro,Developing Suburb,729.0,2,2.0,3.0,2,Poor,4493000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1316.0,2,3.0,28.0,1,Average,4339000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1557.0,3,2.0,15.0,2,Good,9626000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,690.0,1,1.0,32.0,1,,2892000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1195.0,2,2.0,42.0,3,Poor,2301000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1550.0,3,3.0,36.0,2,Average,2000000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1417.0,1,1.0,32.0,2,Poor,5555000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1654.0,3,3.0,18.0,0,Good,3568000.0
+Lucknow,Tier-2 City,Prime City Center,932.0,2,2.0,2.0,1,Average,5202000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1411.0,1,1.0,43.0,0,Excellent,2006000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1729.0,3,3.0,11.0,1,Good,10115000.0
+Davanagere,Tier-3 Town,Prime City Center,1655.0,3,3.0,24.0,1,Good,5653000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1882.0,2,2.0,32.0,2,Good,5433000.0
+Nagpur,Tier-2 City,Developing Suburb,1852.0,3,2.0,1.0,0,Excellent,6538000.0
+Chennai,Tier-1 Metro,Developing Suburb,1438.0,2,2.0,3.0,2,Average,5760000.0
+Surat,Tier-2 City,Developing Suburb,1712.0,3,2.0,44.0,0,Excellent,4821000.0
+Mangaluru,Tier-2 City,Prime City Center,1234.0,3,3.0,15.0,1,Good,6610000.0
+Nagpur,Tier-2 City,Prime City Center,1509.0,3,2.0,37.0,2,Good,7125000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1101.0,2,2.0,7.0,2,Good,4188000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2204.0,4,4.0,9.0,1,Average,12594000.0
+Indore,Tier-2 City,IT / Airport Corridor,1508.0,3,3.0,25.0,0,Average,5063000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,2203.0,3,2.0,33.0,2,Good,3767000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,1812.0,2,3.0,30.0,1,Poor,2085000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1189.0,2,2.0,26.0,1,Good,2198000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1781.0,3,2.0,32.0,2,Average,5222000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,2071.0,2,3.0,32.0,1,Average,10011000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1610.0,4,3.0,46.0,0,Average,12143000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1688.0,2,2.0,23.0,3,Poor,6019000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1363.0,2,2.0,35.0,2,Good,2748000.0
+Kochi,Tier-2 City,Prime City Center,1663.0,4,4.0,37.0,0,Average,7041000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1774.0,2,,1.0,1,Excellent,6758000.0
+Chennai,Tier-1 Metro,Prime City Center,1349.0,3,2.0,5.0,0,Good,12021000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1089.0,3,,5.0,2,Average,6816000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,2320.0,5,4.0,16.0,2,Good,9178000.0
+Belagavi,Tier-2 City,Developing Suburb,1964.0,3,2.0,36.0,1,Excellent,4277000.0
+Kochi,Tier-2 City,Posh Residential Area,1365.0,1,2.0,31.0,0,Good,5781000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1764.0,3,2.0,38.0,0,Poor,1477000.0
+Mumbai,Tier-1 Metro,Developing Suburb,881.0,1,1.0,33.0,1,Excellent,7490000.0
+Ballari,Tier-3 Town,Prime City Center,622.0,1,1.0,28.0,2,Good,2693000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2214.0,4,3.0,16.0,0,Average,12122000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1769.0,4,4.0,38.0,1,Poor,4356000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1625.0,4,3.0,11.0,1,Good,13781000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,1771.0,3,2.0,8.0,1,Average,3330000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,3328.0,6,4.0,21.0,1,Good,7987000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,2102.0,3,2.0,39.0,2,Average,2901000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1106.0,3,,23.0,2,Excellent,4524000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,776.0,2,3.0,39.0,3,Good,9015000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,2198.0,4,3.0,28.0,3,Average,6180000.0
+Belagavi,Tier-2 City,Prime City Center,2095.0,2,3.0,17.0,2,Average,6584000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1949.0,3,2.0,25.0,2,Good,4741000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1227.0,2,2.0,38.0,3,Good,2571000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1839.0,3,2.0,3.0,0,Good,6652000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1274.0,3,3.0,43.0,0,Average,6887000.0
+Mumbai,Tier-1 Metro,Prime City Center,1995.0,2,2.0,10.0,0,Average,21630000.0
+Mumbai,Tier-1 Metro,Prime City Center,2161.0,4,3.0,39.0,2,Poor,14673000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1367.0,3,2.0,46.0,2,Good,4987000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,2239.0,4,4.0,19.0,1,Poor,5493000.0
+Chennai,Tier-1 Metro,Prime City Center,1710.0,2,2.0,41.0,1,Average,9201000.0
+Indore,Tier-2 City,Posh Residential Area,1906.0,4,3.0,11.0,1,Good,8954000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,969.0,2,3.0,36.0,0,Excellent,7915000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1771.0,3,3.0,42.0,1,Average,13696000.0
+Mumbai,Tier-1 Metro,Prime City Center,1299.0,1,1.0,23.0,0,,14333000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1897.0,4,3.0,29.0,0,Good,9510000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,2413.0,4,3.0,27.0,2,Good,4977000.0
+Jaipur,Tier-2 City,Developing Suburb,1801.0,3,2.0,19.0,2,Average,4461000.0
+Indore,Tier-2 City,IT / Airport Corridor,1182.0,2,3.0,34.0,2,Excellent,5478000.0
+Coimbatore,Tier-2 City,Prime City Center,1976.0,4,3.0,42.0,2,Good,8685000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1859.0,3,3.0,17.0,2,Average,3476000.0
+Nagpur,Tier-2 City,Developing Suburb,2720.0,4,3.0,46.0,2,Average,4809000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1782.0,4,3.0,25.0,2,Good,15512000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1346.0,2,2.0,29.0,2,Good,2343000.0
+Mysuru,Tier-2 City,Posh Residential Area,2051.0,4,4.0,1.0,1,Poor,5421000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1584.0,4,3.0,42.0,1,Good,9551000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1692.0,3,2.0,16.0,2,Good,4731000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1167.0,2,2.0,41.0,1,Average,3593000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,1586.0,3,3.0,20.0,1,Good,3980000.0
+Kochi,Tier-2 City,Developing Suburb,,2,3.0,22.0,1,Excellent,5846000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,1583.0,3,2.0,18.0,1,Poor,7986000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1343.0,3,2.0,19.0,3,Average,4475000.0
+Goa,Tier-2 City,Prime City Center,1800.0,3,3.0,31.0,1,Average,9872000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1170.0,2,3.0,35.0,1,Excellent,7775000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1047.0,1,1.0,27.0,1,Excellent,4892000.0
+Udupi,Tier-2 City,Posh Residential Area,2019.0,3,2.0,29.0,2,Average,5301000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1971.0,3,2.0,13.0,2,Good,6766000.0
+Coimbatore,Tier-2 City,Developing Suburb,970.0,2,2.0,24.0,2,Good,3313000.0
+Jaipur,Tier-2 City,Prime City Center,699.0,2,3.0,2.0,2,Good,5599000.0
+Ballari,Tier-3 Town,Developing Suburb,1125.0,2,2.0,20.0,1,Average,2115000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1583.0,3,2.0,30.0,1,Average,9376000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,2250.0,4,3.0,26.0,1,Average,2580000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1571.0,2,3.0,7.0,2,Good,5338000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1250.0,2,2.0,16.0,2,Poor,2974000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,1727.0,3,2.0,44.0,1,Excellent,10759000.0
+Kochi,Tier-2 City,Posh Residential Area,1591.0,4,3.0,30.0,0,Average,6278000.0
+Chennai,Tier-1 Metro,Developing Suburb,932.0,2,2.0,21.0,0,Average,3513000.0
+Goa,Tier-2 City,Developing Suburb,935.0,2,2.0,24.0,2,Good,4249000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,949.0,2,3.0,41.0,0,Good,2405000.0
+Bengaluru,Tier-1 Metro,Prime City Center,2940.0,4,3.0,19.0,0,Poor,15431000.0
+Mangaluru,Tier-2 City,Prime City Center,2097.0,4,3.0,39.0,1,Average,7284000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1341.0,2,2.0,2.0,2,Excellent,16635000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2226.0,5,4.0,39.0,2,Average,6371000.0
+Hyderabad,Tier-1 Metro,Outskirts / Rural Land,1355.0,2,2.0,28.0,1,Average,3313000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,,3,2.0,9.0,2,Good,7379000.0
+Mangaluru,Tier-2 City,Prime City Center,1692.0,4,3.0,18.0,1,Poor,5174000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1307.0,2,2.0,24.0,3,Average,5851000.0
+Ballari,Tier-3 Town,Developing Suburb,2004.0,3,3.0,15.0,1,Average,3520000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1722.0,2,2.0,37.0,2,Average,2603000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1857.0,2,2.0,20.0,1,,4185000.0
+Indore,Tier-2 City,Posh Residential Area,1762.0,3,,46.0,1,Poor,4042000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1757.0,3,3.0,8.0,2,Average,6632000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,2066.0,2,2.0,18.0,1,Poor,1734000.0
+Coimbatore,Tier-2 City,Developing Suburb,2994.0,6,5.0,2.0,1,Good,9176000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,2299.0,3,2.0,44.0,1,Average,4648000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1764.0,3,3.0,10.0,1,Average,3050000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1488.0,3,2.0,16.0,1,Excellent,8842000.0
+Goa,Tier-2 City,IT / Airport Corridor,1546.0,3,2.0,36.0,1,Good,7515000.0
+Mangaluru,Tier-2 City,Developing Suburb,997.0,1,1.0,25.0,2,Poor,1736000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1996.0,3,2.0,29.0,2,Excellent,8516000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1122.0,2,3.0,12.0,1,Average,3458000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1456.0,1,1.0,41.0,2,Average,3748000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1999.0,2,3.0,44.0,2,Good,3147000.0
+Davanagere,Tier-3 Town,Developing Suburb,1527.0,4,3.0,42.0,0,Good,2879000.0
+Coimbatore,Tier-2 City,Developing Suburb,1394.0,2,2.0,38.0,1,Average,2998000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1027.0,2,2.0,19.0,2,Average,4363000.0
+Mangaluru,Tier-2 City,Developing Suburb,2277.0,3,2.0,,2,Good,5134000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1217.0,3,3.0,19.0,0,Average,4975000.0
+Indore,Tier-2 City,Developing Suburb,,2,2.0,20.0,1,Excellent,4599000.0
+Goa,Tier-2 City,Developing Suburb,718.0,1,1.0,34.0,1,Average,2380000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1640.0,2,3.0,9.0,3,Excellent,4969000.0
+Indore,Tier-2 City,IT / Airport Corridor,1477.0,2,2.0,4.0,1,Good,6450000.0
+Goa,Tier-2 City,IT / Airport Corridor,1745.0,2,2.0,26.0,3,Good,8890000.0
+Kolkata,Tier-1 Metro,Prime City Center,1039.0,3,2.0,20.0,1,Good,8310000.0
+Nagpur,Tier-2 City,Posh Residential Area,2032.0,4,3.0,1.0,1,Good,9606000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,694.0,1,1.0,41.0,1,Average,1861000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1602.0,2,2.0,9.0,2,Average,3351000.0
+Surat,Tier-2 City,Posh Residential Area,1710.0,3,2.0,,1,Average,5654000.0
+Lucknow,Tier-2 City,Prime City Center,1680.0,4,4.0,6.0,1,Excellent,11497000.0
+Udupi,Tier-2 City,Developing Suburb,1732.0,2,2.0,30.0,2,Good,3623000.0
+Chennai,Tier-1 Metro,Prime City Center,2060.0,2,3.0,8.0,3,Average,13889000.0
+Bengaluru,Tier-1 Metro,Prime City Center,2339.0,3,2.0,40.0,1,Average,14642000.0
+Indore,Tier-2 City,Prime City Center,1569.0,3,2.0,17.0,0,Average,7088000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1147.0,2,2.0,26.0,2,Good,4122000.0
+Belagavi,Tier-2 City,Posh Residential Area,1942.0,3,2.0,46.0,2,,4380000.0
+Udupi,Tier-2 City,Posh Residential Area,1504.0,4,3.0,22.0,0,Good,5574000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,2308.0,4,4.0,15.0,3,Excellent,17941000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1337.0,1,2.0,39.0,0,Average,1536000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1204.0,2,2.0,42.0,2,Average,2570000.0
+Lucknow,Tier-2 City,Developing Suburb,1725.0,2,2.0,17.0,1,Average,4059000.0
+Kalaburagi,Tier-3 Town,Prime City Center,745.0,1,1.0,39.0,2,Average,2266000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1407.0,2,2.0,28.0,1,,6608000.0
+Coimbatore,Tier-2 City,Developing Suburb,1478.0,2,2.0,3.0,2,Poor,2973000.0
+Udupi,Tier-2 City,Prime City Center,1765.0,3,3.0,17.0,3,Excellent,8665000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1132.0,1,1.0,32.0,1,Average,3471000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1193.0,1,2.0,11.0,1,Average,5882000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,2252.0,4,3.0,3.0,1,Excellent,11098000.0
+Chennai,Tier-1 Metro,Prime City Center,,3,2.0,20.0,2,Good,12933000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,2100.0,4,3.0,34.0,3,Average,12319000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,,2,2.0,33.0,2,Good,3511000.0
+Jaipur,Tier-2 City,Prime City Center,1622.0,4,3.0,,1,Average,8100000.0
+Jaipur,Tier-2 City,Developing Suburb,1762.0,3,2.0,17.0,3,,5440000.0
+Mysuru,Tier-2 City,Developing Suburb,2559.0,4,4.0,8.0,1,Good,6655000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1537.0,3,3.0,34.0,1,Good,3071000.0
+Indore,Tier-2 City,Posh Residential Area,1564.0,2,2.0,31.0,1,Average,5648000.0
+Goa,Tier-2 City,Developing Suburb,2221.0,4,4.0,3.0,1,Good,9116000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1452.0,2,2.0,40.0,2,Poor,3370000.0
+Indore,Tier-2 City,Posh Residential Area,1798.0,3,3.0,20.0,2,Average,6804000.0
+Mangaluru,Tier-2 City,Prime City Center,2176.0,3,2.0,2.0,0,Average,8999000.0
+Pune,Tier-1 Metro,Developing Suburb,1351.0,3,2.0,12.0,1,Poor,3768000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1827.0,4,3.0,32.0,1,Average,8454000.0
+Nagpur,Tier-2 City,Posh Residential Area,2558.0,4,3.0,19.0,2,Good,10407000.0
+Coimbatore,Tier-2 City,Prime City Center,2129.0,5,4.0,12.0,1,Excellent,13749000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1798.0,4,3.0,40.0,0,Average,4965000.0
+Kochi,Tier-2 City,Developing Suburb,1533.0,4,3.0,1.0,2,Average,4976000.0
+Goa,Tier-2 City,Developing Suburb,1336.0,2,2.0,1.0,2,Average,4908000.0
+Mysuru,Tier-2 City,Posh Residential Area,1136.0,3,2.0,27.0,3,Average,4205000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,2435.0,4,3.0,15.0,3,Poor,15892000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,2334.0,4,3.0,9.0,2,Excellent,16078000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1308.0,2,2.0,7.0,0,Average,7144000.0
+Pune,Tier-1 Metro,Prime City Center,1826.0,4,4.0,15.0,2,Average,12504000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1708.0,3,2.0,21.0,1,Poor,2529000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,2266.0,4,3.0,8.0,2,Excellent,7205000.0
+Lucknow,Tier-2 City,Developing Suburb,1849.0,3,2.0,27.0,1,Good,4844000.0
+Coimbatore,Tier-2 City,Developing Suburb,1638.0,4,3.0,29.0,2,Excellent,5694000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1368.0,2,2.0,32.0,1,Good,5743000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1827.0,2,2.0,25.0,0,Average,4322000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1469.0,2,2.0,25.0,2,Average,3655000.0
+Mangaluru,Tier-2 City,Outskirts / Rural Land,1765.0,3,3.0,26.0,1,Good,3185000.0
+Kolkata,Tier-1 Metro,Prime City Center,1610.0,2,2.0,45.0,3,Average,7702000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1456.0,2,3.0,7.0,1,Good,3083000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1144.0,1,1.0,4.0,2,Poor,3067000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1917.0,2,2.0,29.0,3,Poor,6321000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,,2,2.0,24.0,2,Good,6560000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,2579.0,4,3.0,34.0,1,Good,6305000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1113.0,2,2.0,6.0,1,Good,3255000.0
+Indore,Tier-2 City,Prime City Center,1975.0,3,2.0,38.0,1,Average,7363000.0
+Davanagere,Tier-3 Town,Developing Suburb,1607.0,3,2.0,40.0,2,Good,2997000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,2742.0,5,5.0,6.0,2,Average,14370000.0
+Kochi,Tier-2 City,Posh Residential Area,1935.0,3,3.0,46.0,3,Poor,4678000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1819.0,3,2.0,45.0,0,Average,3815000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1608.0,3,3.0,43.0,1,Average,6174000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1284.0,2,2.0,33.0,0,Average,6710000.0
+Coimbatore,Tier-2 City,Outskirts / Rural Land,1812.0,2,2.0,15.0,2,Average,3082000.0
+Coimbatore,Tier-2 City,Developing Suburb,931.0,2,2.0,11.0,0,Average,2676000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,955.0,1,1.0,45.0,0,Poor,1859000.0
+Belagavi,Tier-2 City,Prime City Center,2176.0,5,4.0,7.0,2,Poor,5955000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,734.0,2,3.0,33.0,1,Average,2363000.0
+Goa,Tier-2 City,Outskirts / Rural Land,1484.0,2,2.0,27.0,2,Poor,2330000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1104.0,2,2.0,22.0,1,Good,4404000.0
+Mumbai,Tier-1 Metro,Prime City Center,1441.0,3,3.0,5.0,1,Average,18090000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1746.0,3,2.0,39.0,1,Average,11412000.0
+Coimbatore,Tier-2 City,Posh Residential Area,2162.0,4,3.0,19.0,2,Average,8058000.0
+Kalaburagi,Tier-3 Town,Prime City Center,2283.0,4,3.0,1.0,1,Good,8192000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1172.0,3,2.0,26.0,1,Excellent,5903000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,1408.0,1,1.0,24.0,1,Good,1729000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,3757.0,6,4.0,15.0,1,,8967000.0
+Mumbai,Tier-1 Metro,Prime City Center,1520.0,2,2.0,39.0,2,Average,14761000.0
+Pune,Tier-1 Metro,Posh Residential Area,1191.0,3,3.0,16.0,0,Good,8527000.0
+Udupi,Tier-2 City,Prime City Center,1278.0,1,2.0,10.0,3,Good,5844000.0
+Pune,Tier-1 Metro,Prime City Center,1523.0,3,2.0,31.0,1,Average,9309000.0
+Indore,Tier-2 City,Posh Residential Area,1446.0,2,2.0,7.0,2,Average,5797000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1528.0,2,2.0,5.0,2,Average,6351000.0
+Coimbatore,Tier-2 City,Developing Suburb,1639.0,4,4.0,,2,Excellent,6205000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1635.0,2,2.0,7.0,2,Good,3391000.0
+Udupi,Tier-2 City,Posh Residential Area,1153.0,2,2.0,6.0,1,Good,4762000.0
+Lucknow,Tier-2 City,Posh Residential Area,1842.0,3,3.0,29.0,2,Average,6290000.0
+Davanagere,Tier-3 Town,Developing Suburb,1713.0,4,4.0,12.0,1,Average,3381000.0
+Udupi,Tier-2 City,Posh Residential Area,1908.0,2,2.0,32.0,1,Average,4711000.0
+Jaipur,Tier-2 City,Prime City Center,758.0,1,1.0,20.0,2,Average,4073000.0
+Chennai,Tier-1 Metro,Developing Suburb,1732.0,3,2.0,30.0,1,Good,6477000.0
+Hyderabad,Tier-1 Metro,Prime City Center,617.0,1,1.0,7.0,2,Good,6822000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,,2,2.0,45.0,1,Average,7553000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1992.0,3,2.0,16.0,1,Good,6066000.0
+Belagavi,Tier-2 City,Posh Residential Area,2194.0,5,4.0,10.0,3,Average,7009000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1824.0,4,3.0,6.0,2,Excellent,6954000.0
+Mysuru,Tier-2 City,Developing Suburb,2001.0,2,2.0,6.0,2,Average,4299000.0
+Surat,Tier-2 City,Prime City Center,1495.0,3,2.0,13.0,2,Average,7573000.0
+Goa,Tier-2 City,Posh Residential Area,1385.0,2,2.0,13.0,3,Average,7548000.0
+Mangaluru,Tier-2 City,Developing Suburb,3050.0,4,4.0,44.0,1,Average,4919000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,2080.0,2,2.0,30.0,2,Average,5940000.0
+Surat,Tier-2 City,Prime City Center,1040.0,1,1.0,,1,Good,5350000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,748.0,1,1.0,33.0,0,Excellent,3992000.0
+Udupi,Tier-2 City,Posh Residential Area,1408.0,3,2.0,1.0,0,Good,5581000.0
+Davanagere,Tier-3 Town,Developing Suburb,2270.0,4,3.0,9.0,1,Average,4049000.0
+Davanagere,Tier-3 Town,Developing Suburb,1675.0,3,3.0,12.0,2,,3831000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,600.0,2,2.0,46.0,2,Average,4075000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1558.0,3,3.0,18.0,2,Poor,3874000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1649.0,2,2.0,43.0,2,Good,2012000.0
+Kalaburagi,Tier-3 Town,Prime City Center,600.0,1,1.0,14.0,0,Good,2573000.0
+Jaipur,Tier-2 City,Developing Suburb,1663.0,2,3.0,30.0,1,Poor,2901000.0
+Indore,Tier-2 City,Posh Residential Area,1123.0,2,2.0,19.0,1,Poor,3311000.0
+Kochi,Tier-2 City,Posh Residential Area,696.0,1,1.0,21.0,2,Excellent,4785000.0
+Lucknow,Tier-2 City,Posh Residential Area,2484.0,4,3.0,39.0,0,Poor,5724000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,1100.0,1,1.0,13.0,1,Average,2241000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,1303.0,2,3.0,29.0,3,Good,3870000.0
+Indore,Tier-2 City,Posh Residential Area,,3,3.0,16.0,2,Average,5594000.0
+Ballari,Tier-3 Town,Prime City Center,1651.0,4,4.0,20.0,2,Average,5062000.0
+Udupi,Tier-2 City,Developing Suburb,,5,4.0,31.0,2,Average,4426000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1028.0,1,1.0,37.0,1,Good,5394000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1490.0,1,1.0,7.0,0,Good,11919000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1713.0,4,4.0,35.0,2,Good,6111000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1198.0,3,2.0,25.0,2,Excellent,5234000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1482.0,3,2.0,31.0,2,Good,4230000.0
+Goa,Tier-2 City,Posh Residential Area,1959.0,3,,35.0,1,Average,8611000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,1257.0,3,2.0,36.0,2,Average,6724000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1474.0,2,2.0,27.0,0,Good,3611000.0
+Mangaluru,Tier-2 City,Developing Suburb,1426.0,2,3.0,46.0,0,Good,3104000.0
+Goa,Tier-2 City,IT / Airport Corridor,1596.0,3,2.0,20.0,1,Good,8363000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1776.0,2,2.0,44.0,1,Good,13248000.0
+Udupi,Tier-2 City,Posh Residential Area,1955.0,3,2.0,35.0,0,Poor,3509000.0
+Belagavi,Tier-2 City,Developing Suburb,2658.0,3,2.0,17.0,0,Average,4312000.0
+Coimbatore,Tier-2 City,Posh Residential Area,600.0,1,2.0,38.0,2,Average,2763000.0
+Lucknow,Tier-2 City,Prime City Center,1563.0,3,2.0,10.0,2,Average,7448000.0
+Coimbatore,Tier-2 City,Developing Suburb,940.0,1,1.0,46.0,1,Poor,1365000.0
+Nagpur,Tier-2 City,Posh Residential Area,1450.0,2,2.0,5.0,1,Good,6973000.0
+Bengaluru,Tier-1 Metro,Prime City Center,2108.0,4,4.0,43.0,3,Good,16382000.0
+Pune,Tier-1 Metro,Developing Suburb,2273.0,3,2.0,32.0,0,Average,6691000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,2297.0,5,4.0,20.0,1,Average,6458000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2292.0,3,2.0,39.0,2,Average,3521000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1560.0,3,2.0,24.0,0,Average,8701000.0
+Surat,Tier-2 City,Developing Suburb,2377.0,3,2.0,32.0,2,Good,5868000.0
+Kalaburagi,Tier-3 Town,Prime City Center,2480.0,4,3.0,20.0,2,Good,7789000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1722.0,3,2.0,16.0,3,Good,15867000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,2262.0,4,3.0,8.0,2,Good,5318000.0
+Ballari,Tier-3 Town,Developing Suburb,1671.0,4,4.0,39.0,3,Good,3436000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,2383.0,5,4.0,17.0,0,Poor,4980000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1566.0,3,2.0,5.0,2,Average,6661000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1333.0,3,2.0,29.0,0,Poor,2319000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1068.0,3,3.0,43.0,2,Excellent,3632000.0
+Ballari,Tier-3 Town,Developing Suburb,1560.0,2,3.0,4.0,2,Average,2954000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1694.0,2,2.0,25.0,1,Average,8726000.0
+Davanagere,Tier-3 Town,Prime City Center,1158.0,3,3.0,44.0,2,Excellent,4896000.0
+Mumbai,Tier-1 Metro,Prime City Center,1520.0,4,,32.0,0,Excellent,21738000.0
+Mysuru,Tier-2 City,Developing Suburb,1376.0,1,1.0,12.0,1,Good,3520000.0
+Surat,Tier-2 City,Prime City Center,1090.0,3,2.0,9.0,3,Poor,4360000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2189.0,5,5.0,14.0,1,Poor,5727000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,2280.0,4,3.0,33.0,0,Average,3581000.0
+Udupi,Tier-2 City,IT / Airport Corridor,2186.0,5,5.0,46.0,1,Average,4821000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1606.0,3,2.0,21.0,2,Poor,1925000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1638.0,3,2.0,39.0,0,Average,3310000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1097.0,2,2.0,31.0,1,Excellent,4581000.0
+Coimbatore,Tier-2 City,Prime City Center,1866.0,4,,9.0,2,Average,9197000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1738.0,2,2.0,37.0,0,Good,16102000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,3129.0,5,4.0,5.0,1,Good,27943000.0
+Goa,Tier-2 City,Posh Residential Area,2215.0,3,2.0,10.0,2,Average,11267000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1814.0,3,3.0,21.0,1,Good,8998000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1628.0,2,2.0,19.0,2,Average,14957000.0
+Udupi,Tier-2 City,IT / Airport Corridor,2171.0,4,3.0,35.0,0,Average,4908000.0
+Lucknow,Tier-2 City,Posh Residential Area,1174.0,2,2.0,27.0,3,Good,5579000.0
+Shivamogga,Tier-3 Town,Prime City Center,2243.0,4,4.0,33.0,3,Average,6157000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1085.0,1,,1.0,1,Excellent,8490000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1358.0,2,3.0,12.0,0,Average,5020000.0
+Chennai,Tier-1 Metro,Posh Residential Area,694.0,1,1.0,18.0,3,Good,5920000.0
+Chennai,Tier-1 Metro,Prime City Center,1969.0,2,2.0,35.0,1,Average,11087000.0
+Pune,Tier-1 Metro,Posh Residential Area,1780.0,3,3.0,29.0,2,Average,8856000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1358.0,2,2.0,3.0,2,Poor,4889000.0
+Udupi,Tier-2 City,Posh Residential Area,1167.0,1,1.0,45.0,2,Good,3451000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,2367.0,4,3.0,45.0,2,Good,5641000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1581.0,3,3.0,30.0,1,Good,8501000.0
+Udupi,Tier-2 City,Posh Residential Area,1251.0,2,2.0,37.0,1,Average,3359000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,2649.0,4,,29.0,2,Good,6912000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1308.0,2,3.0,25.0,2,Good,5806000.0
+Kochi,Tier-2 City,IT / Airport Corridor,2242.0,4,3.0,28.0,2,Good,8318000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1051.0,2,2.0,46.0,3,Average,2791000.0
+Mangaluru,Tier-2 City,Prime City Center,1465.0,3,3.0,23.0,2,Good,7300000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1911.0,3,3.0,11.0,1,Good,6113000.0
+Nagpur,Tier-2 City,Posh Residential Area,1620.0,4,4.0,22.0,2,Average,6404000.0
+Goa,Tier-2 City,Outskirts / Rural Land,1777.0,2,2.0,11.0,1,Good,4922000.0
+Nagpur,Tier-2 City,Prime City Center,1370.0,2,2.0,16.0,0,Good,7343000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,819.0,1,2.0,16.0,1,Average,7469000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2412.0,3,2.0,45.0,2,Poor,3589000.0
+Coimbatore,Tier-2 City,Prime City Center,1402.0,1,2.0,28.0,3,Average,5916000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1800.0,4,4.0,35.0,1,Good,7351000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,2015.0,3,2.0,37.0,1,Good,6875000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1811.0,4,4.0,16.0,2,Average,11227000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1282.0,3,3.0,2.0,2,Good,6445000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,2253.0,3,2.0,25.0,2,Excellent,8472000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,1917.0,3,2.0,24.0,2,Average,5932000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1753.0,3,2.0,24.0,2,Excellent,7197000.0
+Kolkata,Tier-1 Metro,Prime City Center,1741.0,2,2.0,32.0,1,Excellent,12403000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,2525.0,4,3.0,21.0,1,Good,12945000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1270.0,3,2.0,44.0,1,Good,3506000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,1866.0,3,3.0,24.0,2,Excellent,3260000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1375.0,2,3.0,27.0,0,Good,8945000.0
+Mysuru,Tier-2 City,Prime City Center,643.0,1,1.0,2.0,2,Average,3618000.0
+Indore,Tier-2 City,Developing Suburb,629.0,1,1.0,7.0,1,Good,2590000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1122.0,2,2.0,8.0,1,Good,14507000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,1308.0,2,3.0,39.0,1,Good,1880000.0
+Indore,Tier-2 City,Outskirts / Rural Land,2780.0,6,4.0,29.0,1,Average,4599000.0
+Chennai,Tier-1 Metro,Developing Suburb,2013.0,4,3.0,6.0,1,Good,9032000.0
+Kalaburagi,Tier-3 Town,Prime City Center,2060.0,3,3.0,41.0,2,Poor,3579000.0
+Mangaluru,Tier-2 City,Developing Suburb,1319.0,1,1.0,20.0,1,Excellent,3765000.0
+Lucknow,Tier-2 City,Prime City Center,1682.0,3,3.0,11.0,2,Average,7934000.0
+Surat,Tier-2 City,Prime City Center,2849.0,5,5.0,32.0,1,Average,10723000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1019.0,2,3.0,10.0,1,Average,2127000.0
+Surat,Tier-2 City,Posh Residential Area,1887.0,2,2.0,42.0,1,Poor,4398000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2488.0,4,3.0,8.0,3,Good,16638000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,2152.0,3,3.0,38.0,1,Excellent,3533000.0
+Nagpur,Tier-2 City,Posh Residential Area,2587.0,3,2.0,40.0,1,Good,8592000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1761.0,2,2.0,6.0,3,Average,14812000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,1964.0,3,2.0,27.0,1,Average,3149000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,,3,2.0,37.0,2,Good,6319000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1927.0,3,2.0,21.0,1,Excellent,7944000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,1174.0,3,2.0,43.0,2,Average,2689000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,2062.0,3,2.0,9.0,1,Average,6450000.0
+Pune,Tier-1 Metro,Developing Suburb,1803.0,4,3.0,23.0,3,Average,6555000.0
+Mysuru,Tier-2 City,Posh Residential Area,1683.0,4,3.0,33.0,2,Excellent,7361000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2558.0,5,4.0,6.0,1,Good,23848000.0
+Mysuru,Tier-2 City,Developing Suburb,1512.0,3,2.0,46.0,0,Average,2554000.0
+Surat,Tier-2 City,Outskirts / Rural Land,2278.0,4,3.0,30.0,1,Average,3821000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2330.0,4,3.0,2.0,2,Excellent,9275000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2095.0,4,3.0,23.0,1,Poor,11347000.0
+Belagavi,Tier-2 City,Prime City Center,1148.0,3,2.0,20.0,1,Average,4301000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1837.0,2,2.0,40.0,2,Good,4967000.0
+Pune,Tier-1 Metro,Developing Suburb,2668.0,5,4.0,38.0,1,Average,7820000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,704.0,1,1.0,4.0,1,Poor,6646000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,1552.0,4,4.0,12.0,1,Good,2940000.0
+Surat,Tier-2 City,Developing Suburb,2254.0,5,4.0,35.0,2,Excellent,7178000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1590.0,2,3.0,26.0,3,Good,4929000.0
+Kochi,Tier-2 City,IT / Airport Corridor,,4,3.0,44.0,1,Excellent,8329000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2383.0,4,4.0,32.0,2,Good,6549000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1771.0,2,2.0,26.0,0,Good,5476000.0
+Chennai,Tier-1 Metro,Developing Suburb,1915.0,4,3.0,37.0,1,Average,6101000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1698.0,4,3.0,14.0,1,Good,7531000.0
+Kochi,Tier-2 City,Developing Suburb,1805.0,2,2.0,,1,Excellent,6641000.0
+Ballari,Tier-3 Town,Posh Residential Area,2743.0,6,4.0,41.0,1,Average,5762000.0
+Mangaluru,Tier-2 City,Prime City Center,1617.0,3,2.0,45.0,2,Average,5357000.0
+Kochi,Tier-2 City,Developing Suburb,1466.0,2,2.0,18.0,3,Average,3947000.0
+Mangaluru,Tier-2 City,Prime City Center,2192.0,4,3.0,7.0,0,Average,9173000.0
+Belagavi,Tier-2 City,Posh Residential Area,1212.0,2,3.0,14.0,1,Poor,2792000.0
+Ballari,Tier-3 Town,Prime City Center,1330.0,3,2.0,43.0,3,Good,4223000.0
+Chennai,Tier-1 Metro,Developing Suburb,1334.0,3,3.0,43.0,1,Excellent,5711000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1517.0,3,2.0,18.0,2,Average,13941000.0
+Pune,Tier-1 Metro,Developing Suburb,1540.0,4,3.0,10.0,1,,4542000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,2014.0,3,2.0,27.0,1,Poor,1802000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1472.0,2,2.0,6.0,1,Excellent,20492000.0
+Coimbatore,Tier-2 City,Prime City Center,2035.0,3,2.0,24.0,2,Average,8375000.0
+Jaipur,Tier-2 City,Posh Residential Area,2099.0,3,2.0,2.0,2,Average,8678000.0
+Jaipur,Tier-2 City,Developing Suburb,1310.0,3,2.0,29.0,1,Average,3505000.0
+Lucknow,Tier-2 City,Posh Residential Area,2088.0,4,4.0,22.0,2,Average,7440000.0
+Jaipur,Tier-2 City,Posh Residential Area,2135.0,3,2.0,46.0,1,Average,6470000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,734.0,2,3.0,32.0,0,Excellent,4261000.0
+Surat,Tier-2 City,Developing Suburb,1803.0,2,3.0,13.0,2,Good,5355000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1387.0,2,3.0,27.0,2,Good,4114000.0
+Shivamogga,Tier-3 Town,Developing Suburb,2328.0,5,4.0,10.0,1,Average,4343000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1381.0,2,2.0,20.0,1,Good,2114000.0
+Lucknow,Tier-2 City,Posh Residential Area,953.0,2,2.0,25.0,3,Good,4832000.0
+Jaipur,Tier-2 City,Developing Suburb,1634.0,3,2.0,42.0,2,Average,3606000.0
+Davanagere,Tier-3 Town,Prime City Center,1184.0,2,2.0,13.0,2,Good,4825000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,2092.0,3,2.0,8.0,0,Average,3571000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1230.0,1,1.0,44.0,2,Good,3354000.0
+Hyderabad,Tier-1 Metro,Outskirts / Rural Land,1641.0,3,,30.0,1,Average,3911000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,2454.0,3,3.0,23.0,3,Excellent,16873000.0
+Hyderabad,Tier-1 Metro,Prime City Center,2221.0,3,2.0,23.0,0,Poor,9560000.0
+Ballari,Tier-3 Town,Posh Residential Area,,4,3.0,44.0,1,Good,4815000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1584.0,4,4.0,2.0,1,Good,5530000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1849.0,3,2.0,40.0,2,Good,12152000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,2008.0,3,2.0,22.0,2,Average,12206000.0
+Mysuru,Tier-2 City,Prime City Center,1137.0,3,3.0,44.0,1,Average,4084000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,2093.0,3,2.0,32.0,2,Good,6389000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1077.0,1,1.0,18.0,2,Average,2114000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1948.0,2,2.0,18.0,0,Average,4459000.0
+Chennai,Tier-1 Metro,Prime City Center,1074.0,1,1.0,37.0,2,Good,8184000.0
+Mysuru,Tier-2 City,Posh Residential Area,2671.0,3,2.0,15.0,3,Good,9599000.0
+Kochi,Tier-2 City,Prime City Center,2047.0,3,2.0,24.0,0,Average,8588000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,841.0,1,1.0,8.0,0,Average,1103000.0
+Udupi,Tier-2 City,Prime City Center,1650.0,4,3.0,38.0,1,Average,5181000.0
+Pune,Tier-1 Metro,Developing Suburb,1379.0,1,2.0,10.0,0,Good,5635000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1317.0,2,2.0,7.0,1,Good,6585000.0
+Chennai,Tier-1 Metro,Developing Suburb,1726.0,4,4.0,33.0,2,Good,6870000.0
+Goa,Tier-2 City,Developing Suburb,1167.0,2,2.0,43.0,2,Excellent,5082000.0
+Indore,Tier-2 City,Developing Suburb,2046.0,3,3.0,27.0,1,Average,4367000.0
+Nagpur,Tier-2 City,Outskirts / Rural Land,2016.0,3,2.0,19.0,2,Poor,2242000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,1833.0,3,2.0,33.0,2,Poor,7961000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1640.0,3,2.0,3.0,3,Average,5536000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1993.0,3,3.0,13.0,0,Excellent,8765000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,2062.0,2,2.0,34.0,2,Good,6603000.0
+Goa,Tier-2 City,IT / Airport Corridor,1887.0,4,3.0,16.0,3,Average,8723000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,968.0,1,1.0,14.0,1,Average,2286000.0
+Surat,Tier-2 City,Posh Residential Area,1240.0,2,3.0,8.0,1,Good,6602000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1511.0,3,2.0,19.0,1,Good,5162000.0
+Davanagere,Tier-3 Town,Prime City Center,883.0,1,1.0,22.0,2,Average,2990000.0
+Surat,Tier-2 City,Posh Residential Area,1766.0,4,3.0,15.0,1,Excellent,9801000.0
+Ballari,Tier-3 Town,Prime City Center,2384.0,4,3.0,38.0,3,Good,6996000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,2301.0,3,3.0,19.0,2,Average,7272000.0
+Lucknow,Tier-2 City,Posh Residential Area,2035.0,3,3.0,16.0,1,Excellent,10191000.0
+Mangaluru,Tier-2 City,Developing Suburb,2028.0,4,3.0,30.0,2,Poor,3193000.0
+Hyderabad,Tier-1 Metro,Prime City Center,2802.0,5,4.0,24.0,0,Excellent,23021000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2089.0,4,4.0,34.0,1,,23028000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,2131.0,5,4.0,37.0,2,Good,7338000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,902.0,3,3.0,31.0,2,Good,4037000.0
+Bengaluru,Tier-1 Metro,Prime City Center,2343.0,3,2.0,41.0,1,Average,14737000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1857.0,2,2.0,36.0,2,Excellent,2992000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1609.0,2,2.0,44.0,1,Good,2589000.0
+Surat,Tier-2 City,Posh Residential Area,1480.0,3,2.0,19.0,1,Good,7043000.0
+Ballari,Tier-3 Town,Posh Residential Area,1365.0,3,3.0,6.0,1,Excellent,5666000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,2304.0,4,3.0,32.0,1,Excellent,3593000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1635.0,3,3.0,34.0,3,Good,5845000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1384.0,1,1.0,5.0,2,Average,3321000.0
+Nagpur,Tier-2 City,Developing Suburb,1249.0,3,3.0,2.0,1,Excellent,5402000.0
+Ballari,Tier-3 Town,Posh Residential Area,1739.0,3,2.0,30.0,1,Good,4768000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1463.0,2,3.0,40.0,1,Excellent,13793000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1344.0,2,2.0,19.0,1,Good,6018000.0
+Nagpur,Tier-2 City,Developing Suburb,931.0,1,2.0,9.0,2,Average,2540000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,2149.0,3,2.0,34.0,3,Average,4227000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1578.0,3,2.0,30.0,2,Good,3682000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1086.0,2,3.0,32.0,1,Good,6651000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1509.0,2,2.0,11.0,1,Average,10602000.0
+Surat,Tier-2 City,IT / Airport Corridor,1936.0,3,2.0,19.0,0,Good,7414000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1665.0,4,3.0,32.0,0,Average,2817000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,,3,2.0,1.0,1,Good,7469000.0
+Jaipur,Tier-2 City,Prime City Center,1672.0,3,2.0,36.0,1,Average,6829000.0
+Surat,Tier-2 City,Developing Suburb,986.0,1,1.0,16.0,1,Poor,1922000.0
+Coimbatore,Tier-2 City,Prime City Center,2143.0,5,4.0,43.0,2,Average,7955000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,762.0,1,1.0,12.0,2,,1141000.0
+Pune,Tier-1 Metro,Prime City Center,1890.0,4,3.0,13.0,1,Average,12887000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1970.0,3,3.0,20.0,2,,7818000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1536.0,3,2.0,37.0,1,Average,4831000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1834.0,3,2.0,17.0,1,Excellent,4233000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1506.0,3,2.0,2.0,2,Excellent,5375000.0
+Shivamogga,Tier-3 Town,Prime City Center,1840.0,4,3.0,27.0,1,Average,5337000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2166.0,4,3.0,18.0,3,Excellent,16191000.0
+Kochi,Tier-2 City,Prime City Center,1238.0,2,2.0,18.0,0,Poor,4531000.0
+Kolkata,Tier-1 Metro,Prime City Center,2000.0,3,2.0,24.0,2,Good,13182000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,2530.0,4,3.0,26.0,2,Good,3279000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1788.0,3,2.0,4.0,2,Average,5917000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1388.0,2,3.0,37.0,2,Average,4397000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2827.0,5,4.0,6.0,2,Average,6802000.0
+Indore,Tier-2 City,Developing Suburb,1696.0,3,2.0,35.0,2,Average,3609000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1770.0,2,2.0,17.0,1,Good,5752000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1781.0,3,3.0,14.0,1,Average,6444000.0
+Coimbatore,Tier-2 City,Developing Suburb,1883.0,3,3.0,29.0,2,Average,4283000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1474.0,2,3.0,33.0,2,Average,2004000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1749.0,3,2.0,25.0,3,Average,4107000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,2145.0,5,4.0,26.0,1,Good,13188000.0
+Kochi,Tier-2 City,IT / Airport Corridor,,2,2.0,46.0,1,Average,4194000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1432.0,2,3.0,4.0,2,Excellent,6762000.0
+Goa,Tier-2 City,Posh Residential Area,1498.0,2,3.0,32.0,2,Average,7153000.0
+Coimbatore,Tier-2 City,Posh Residential Area,,1,,11.0,3,Average,4612000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,1295.0,2,2.0,25.0,1,Good,2361000.0
+Surat,Tier-2 City,Prime City Center,,2,2.0,,0,Poor,4407000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1650.0,4,3.0,1.0,1,Good,14670000.0
+Surat,Tier-2 City,IT / Airport Corridor,2085.0,3,2.0,14.0,1,Good,8242000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,2406.0,4,3.0,6.0,3,Average,3327000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1680.0,4,3.0,8.0,1,Poor,10228000.0
+Surat,Tier-2 City,IT / Airport Corridor,1887.0,3,2.0,24.0,1,Average,6209000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1777.0,2,2.0,4.0,1,Poor,5773000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,600.0,1,1.0,45.0,1,Average,2542000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1053.0,3,2.0,45.0,2,Average,3242000.0
+Indore,Tier-2 City,IT / Airport Corridor,2046.0,4,3.0,9.0,0,Average,7089000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2096.0,2,3.0,18.0,1,Good,6100000.0
+Kochi,Tier-2 City,IT / Airport Corridor,2085.0,3,3.0,1.0,3,Good,9576000.0
+Goa,Tier-2 City,IT / Airport Corridor,1558.0,2,2.0,44.0,1,Good,6766000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,613.0,1,1.0,8.0,2,Average,4400000.0
+Pune,Tier-1 Metro,Developing Suburb,1115.0,1,1.0,40.0,1,Average,3459000.0
+Belagavi,Tier-2 City,Prime City Center,1195.0,2,2.0,11.0,2,Excellent,6167000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1977.0,2,3.0,18.0,0,Good,10942000.0
+Ballari,Tier-3 Town,Developing Suburb,1464.0,3,3.0,10.0,1,Excellent,3946000.0
+Coimbatore,Tier-2 City,Posh Residential Area,2529.0,5,4.0,11.0,1,Average,9880000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2413.0,5,5.0,24.0,1,Good,12996000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,2520.0,3,3.0,2.0,1,Good,14852000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1173.0,3,3.0,31.0,1,Average,3092000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,,4,3.0,16.0,2,Average,18856000.0
+Udupi,Tier-2 City,Prime City Center,1402.0,2,2.0,13.0,3,Good,6210000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1820.0,3,2.0,46.0,0,Average,3658000.0
+Udupi,Tier-2 City,Developing Suburb,1231.0,2,2.0,29.0,1,Average,2313000.0
+Pune,Tier-1 Metro,Posh Residential Area,2288.0,4,3.0,7.0,2,Good,15252000.0
+Pune,Tier-1 Metro,Developing Suburb,1241.0,2,3.0,4.0,2,Excellent,7240000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,637.0,1,1.0,32.0,0,Average,1689000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,2708.0,5,5.0,30.0,1,Average,4390000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1880.0,2,2.0,3.0,1,Average,9723000.0
+Jaipur,Tier-2 City,Prime City Center,1094.0,1,1.0,37.0,1,Good,5381000.0
+Ballari,Tier-3 Town,Developing Suburb,1566.0,3,3.0,,3,Average,2867000.0
+Shivamogga,Tier-3 Town,Prime City Center,1350.0,2,2.0,41.0,2,Excellent,5121000.0
+Goa,Tier-2 City,IT / Airport Corridor,1653.0,2,2.0,39.0,2,Average,6352000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,2067.0,3,3.0,2.0,1,Average,2848000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1986.0,4,4.0,13.0,0,Good,18787000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1782.0,4,3.0,15.0,2,,6861000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1653.0,4,4.0,5.0,0,Average,5891000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,2211.0,4,3.0,43.0,1,Average,4730000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,649.0,1,2.0,3.0,1,Excellent,4601000.0
+Ballari,Tier-3 Town,Posh Residential Area,1261.0,2,3.0,8.0,2,Poor,2780000.0
+Pune,Tier-1 Metro,Developing Suburb,1141.0,1,1.0,27.0,1,Excellent,4937000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2173.0,3,2.0,23.0,1,Average,15194000.0
+Belagavi,Tier-2 City,Developing Suburb,1266.0,2,,23.0,2,Good,2953000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,981.0,2,2.0,21.0,2,Good,2644000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1936.0,4,4.0,22.0,0,Average,7017000.0
+Surat,Tier-2 City,Developing Suburb,1177.0,3,2.0,11.0,2,Excellent,4881000.0
+Pune,Tier-1 Metro,Prime City Center,1468.0,1,2.0,40.0,1,Poor,5738000.0
+Davanagere,Tier-3 Town,Developing Suburb,2888.0,5,5.0,37.0,1,Average,4230000.0
+Mangaluru,Tier-2 City,Developing Suburb,2059.0,4,4.0,35.0,2,Good,4952000.0
+Ballari,Tier-3 Town,Prime City Center,1540.0,3,3.0,46.0,1,Average,3856000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,1587.0,3,2.0,22.0,1,Good,4460000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,2122.0,3,2.0,31.0,2,Poor,4045000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1995.0,2,2.0,42.0,3,Average,2635000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1689.0,3,2.0,28.0,1,Average,7560000.0
+Surat,Tier-2 City,Developing Suburb,1704.0,4,3.0,43.0,0,,3909000.0
+Jaipur,Tier-2 City,Prime City Center,880.0,1,1.0,41.0,1,Average,3881000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,771.0,1,1.0,21.0,1,Good,4534000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1558.0,4,4.0,8.0,1,Excellent,6821000.0
+Coimbatore,Tier-2 City,Outskirts / Rural Land,1321.0,3,3.0,8.0,1,,3327000.0
+Indore,Tier-2 City,Posh Residential Area,,3,2.0,38.0,2,Average,6482000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1753.0,3,2.0,2.0,0,Average,10476000.0
+Pune,Tier-1 Metro,Developing Suburb,1248.0,3,2.0,33.0,1,Average,4130000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1735.0,2,2.0,38.0,1,Average,3669000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1433.0,2,3.0,32.0,1,Good,8085000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2725.0,6,4.0,10.0,3,Poor,5681000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1851.0,3,3.0,27.0,1,Average,2465000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,838.0,2,2.0,39.0,2,Excellent,9948000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,2597.0,3,2.0,15.0,2,Average,5982000.0
+Mangaluru,Tier-2 City,Prime City Center,1321.0,2,2.0,26.0,2,Average,5315000.0
+Indore,Tier-2 City,Prime City Center,1143.0,3,2.0,6.0,0,Poor,4589000.0
+Surat,Tier-2 City,Prime City Center,2765.0,4,3.0,28.0,3,Average,10736000.0
+Mumbai,Tier-1 Metro,Prime City Center,1830.0,4,4.0,18.0,0,Excellent,28065000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,2014.0,4,4.0,16.0,0,Average,6807000.0
+Pune,Tier-1 Metro,Developing Suburb,2031.0,3,2.0,41.0,1,Average,5670000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1543.0,3,3.0,43.0,1,Poor,5062000.0
+Jaipur,Tier-2 City,Developing Suburb,1352.0,2,2.0,4.0,1,Average,3682000.0
+Hyderabad,Tier-1 Metro,Outskirts / Rural Land,1437.0,1,2.0,18.0,1,Poor,2196000.0
+Coimbatore,Tier-2 City,Developing Suburb,2487.0,3,2.0,5.0,1,Good,6972000.0
+Jaipur,Tier-2 City,Developing Suburb,1756.0,2,3.0,44.0,2,Good,4215000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,2333.0,4,3.0,46.0,1,Good,12507000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1610.0,3,2.0,3.0,1,Average,14454000.0
+Pune,Tier-1 Metro,Prime City Center,1257.0,1,1.0,32.0,3,Good,9011000.0
+Mysuru,Tier-2 City,Posh Residential Area,900.0,1,1.0,26.0,1,Good,3653000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,1987.0,4,3.0,1.0,2,Average,2989000.0
+Kochi,Tier-2 City,Developing Suburb,2531.0,5,4.0,16.0,3,Good,7859000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1189.0,1,2.0,40.0,0,Poor,4064000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1917.0,4,4.0,30.0,1,Average,4254000.0
+Kochi,Tier-2 City,Developing Suburb,935.0,3,,28.0,2,Good,3806000.0
+Indore,Tier-2 City,Prime City Center,1361.0,3,3.0,8.0,3,Average,7097000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1789.0,3,3.0,44.0,2,Good,13237000.0
+Coimbatore,Tier-2 City,Developing Suburb,751.0,1,1.0,17.0,0,Average,2084000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1641.0,2,2.0,12.0,3,Excellent,11078000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,,3,3.0,18.0,1,Excellent,16958000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1964.0,3,3.0,33.0,1,Excellent,5943000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1564.0,4,3.0,12.0,1,Average,9984000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,2139.0,4,3.0,19.0,1,Average,10548000.0
+Goa,Tier-2 City,Posh Residential Area,1505.0,2,2.0,17.0,2,Average,7772000.0
+Mangaluru,Tier-2 City,Posh Residential Area,942.0,3,3.0,,2,Poor,3200000.0
+Goa,Tier-2 City,IT / Airport Corridor,877.0,1,1.0,40.0,2,Poor,2881000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,657.0,1,2.0,8.0,0,Good,3615000.0
+Surat,Tier-2 City,Developing Suburb,1979.0,3,3.0,16.0,2,Good,5768000.0
+Ballari,Tier-3 Town,Prime City Center,2980.0,5,4.0,42.0,2,Excellent,9572000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,1876.0,3,2.0,12.0,1,Average,4536000.0
+Shivamogga,Tier-3 Town,Prime City Center,2519.0,3,2.0,33.0,3,Average,6263000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,2239.0,3,2.0,11.0,2,Average,14947000.0
+Mangaluru,Tier-2 City,Prime City Center,1380.0,3,,20.0,2,Excellent,8120000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2308.0,4,4.0,23.0,0,Good,13716000.0
+Indore,Tier-2 City,IT / Airport Corridor,,2,,7.0,2,Good,6128000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1411.0,1,1.0,18.0,3,Excellent,5679000.0
+Nagpur,Tier-2 City,Prime City Center,1542.0,3,2.0,2.0,1,Good,9011000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1566.0,3,,25.0,2,Average,4121000.0
+Ballari,Tier-3 Town,Prime City Center,1994.0,3,2.0,39.0,1,Average,4730000.0
+Jaipur,Tier-2 City,Developing Suburb,1301.0,2,3.0,32.0,2,Good,3730000.0
+Goa,Tier-2 City,Outskirts / Rural Land,2112.0,4,3.0,42.0,2,Average,4175000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2105.0,4,3.0,43.0,2,Average,13184000.0
+Indore,Tier-2 City,IT / Airport Corridor,1828.0,3,2.0,36.0,2,Excellent,7403000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,2659.0,4,3.0,29.0,1,Excellent,20809000.0
+Bengaluru,Tier-1 Metro,Prime City Center,2319.0,4,3.0,5.0,1,Good,22031000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2206.0,5,4.0,17.0,2,Good,24081000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1684.0,3,2.0,32.0,1,Good,5469000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1833.0,3,2.0,41.0,1,Average,3489000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1922.0,4,3.0,31.0,0,Poor,7269000.0
+Jaipur,Tier-2 City,Developing Suburb,1657.0,3,3.0,,0,,5394000.0
+Goa,Tier-2 City,IT / Airport Corridor,1455.0,2,2.0,38.0,2,Good,6923000.0
+Chennai,Tier-1 Metro,Developing Suburb,600.0,1,1.0,4.0,2,Poor,2304000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,2023.0,2,3.0,13.0,0,Excellent,8608000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,2192.0,5,5.0,20.0,1,Poor,9319000.0
+Udupi,Tier-2 City,Prime City Center,1046.0,2,,34.0,0,Average,3597000.0
+Chennai,Tier-1 Metro,Prime City Center,1965.0,3,2.0,11.0,1,Good,15385000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1342.0,3,3.0,20.0,0,Average,3592000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1459.0,1,1.0,38.0,1,Poor,2833000.0
+Nagpur,Tier-2 City,Outskirts / Rural Land,2332.0,4,3.0,42.0,2,Average,3192000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,,2,3.0,25.0,2,Good,6533000.0
+Kalaburagi,Tier-3 Town,Prime City Center,1134.0,3,2.0,16.0,1,Average,3781000.0
+Coimbatore,Tier-2 City,Prime City Center,2589.0,4,,44.0,2,Good,10394000.0
+Kochi,Tier-2 City,Posh Residential Area,1574.0,4,3.0,17.0,3,Good,8287000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,2298.0,5,5.0,26.0,1,Poor,2082000.0
+Mysuru,Tier-2 City,Posh Residential Area,819.0,2,2.0,12.0,1,Excellent,5013000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,860.0,1,1.0,41.0,2,Poor,2892000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1175.0,1,1.0,19.0,1,Excellent,7717000.0
+Kolkata,Tier-1 Metro,Prime City Center,1400.0,3,2.0,15.0,2,Good,10886000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,920.0,2,3.0,5.0,2,Excellent,7248000.0
+Nagpur,Tier-2 City,Prime City Center,1842.0,3,2.0,10.0,1,Average,8355000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,1876.0,3,2.0,22.0,2,Average,3569000.0
+Pune,Tier-1 Metro,Posh Residential Area,1183.0,1,2.0,15.0,2,Average,6999000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1224.0,2,2.0,12.0,0,Poor,9073000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1293.0,3,2.0,,1,Good,3665000.0
+Surat,Tier-2 City,IT / Airport Corridor,1044.0,2,3.0,23.0,2,Average,4132000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,600.0,1,1.0,8.0,3,Good,4105000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1606.0,4,3.0,17.0,2,Average,4087000.0
+Mangaluru,Tier-2 City,Prime City Center,1426.0,2,3.0,15.0,3,Average,6372000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1479.0,1,2.0,16.0,1,Good,14805000.0
+Surat,Tier-2 City,Prime City Center,1124.0,3,3.0,24.0,1,Average,5390000.0
+Shivamogga,Tier-3 Town,Prime City Center,2071.0,3,3.0,7.0,1,Good,7813000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,2911.0,6,5.0,14.0,0,Good,10846000.0
+Nagpur,Tier-2 City,Developing Suburb,1216.0,2,3.0,22.0,2,Good,3686000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,2378.0,5,5.0,11.0,3,Average,3826000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1841.0,3,2.0,23.0,2,Good,8669000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1668.0,2,2.0,16.0,2,Excellent,9595000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1471.0,3,3.0,8.0,1,Good,7037000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1607.0,4,3.0,1.0,1,,9464000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2248.0,4,3.0,34.0,1,Good,4681000.0
+Pune,Tier-1 Metro,Posh Residential Area,1058.0,1,1.0,37.0,2,Good,6239000.0
+Pune,Tier-1 Metro,Developing Suburb,1507.0,2,2.0,24.0,1,Good,6095000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,2299.0,4,3.0,29.0,3,Poor,6436000.0
+Kolkata,Tier-1 Metro,Prime City Center,2162.0,4,4.0,15.0,2,Average,13223000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1066.0,2,3.0,14.0,0,Good,4009000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1555.0,2,3.0,11.0,0,Average,4842000.0
+Kochi,Tier-2 City,Posh Residential Area,2029.0,2,3.0,19.0,2,Good,9167000.0
+Belagavi,Tier-2 City,Developing Suburb,1995.0,3,2.0,31.0,1,Average,3156000.0
+Surat,Tier-2 City,IT / Airport Corridor,2157.0,4,3.0,31.0,2,Good,7852000.0
+Surat,Tier-2 City,Prime City Center,1850.0,3,2.0,29.0,2,Poor,5623000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1937.0,2,2.0,39.0,1,Average,13072000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1828.0,4,3.0,5.0,1,Excellent,3992000.0
+Kolkata,Tier-1 Metro,Prime City Center,2471.0,4,3.0,31.0,1,Excellent,17234000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1431.0,2,2.0,36.0,2,Good,5220000.0
+Pune,Tier-1 Metro,Posh Residential Area,1675.0,2,2.0,41.0,0,Average,7272000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1122.0,1,2.0,,2,Good,1933000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1020.0,2,2.0,35.0,2,Good,7493000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1819.0,3,2.0,9.0,2,Good,12153000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1273.0,3,2.0,19.0,0,Poor,2783000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1620.0,3,2.0,2.0,2,Good,13008000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,2491.0,4,3.0,30.0,2,Good,12275000.0
+Davanagere,Tier-3 Town,Developing Suburb,2461.0,3,2.0,46.0,1,Excellent,4267000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,2807.0,6,4.0,15.0,2,Poor,18010000.0
+Kochi,Tier-2 City,Developing Suburb,2502.0,4,4.0,39.0,2,Good,6374000.0
+Chennai,Tier-1 Metro,Developing Suburb,2900.0,6,4.0,7.0,2,Good,12659000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,1877.0,3,3.0,4.0,1,Average,3875000.0
+Mumbai,Tier-1 Metro,Prime City Center,1180.0,2,3.0,1.0,2,Average,15760000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1130.0,2,2.0,23.0,1,Average,2753000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2376.0,4,4.0,37.0,2,Average,9516000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1677.0,4,3.0,8.0,3,Average,7422000.0
+Surat,Tier-2 City,IT / Airport Corridor,1716.0,3,2.0,8.0,1,Good,7091000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1364.0,3,2.0,37.0,1,Good,9702000.0
+Coimbatore,Tier-2 City,Developing Suburb,1427.0,2,3.0,11.0,2,Good,4801000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1850.0,4,3.0,22.0,0,Excellent,5716000.0
+Belagavi,Tier-2 City,Prime City Center,1101.0,3,3.0,37.0,1,Average,3891000.0
+Ballari,Tier-3 Town,Developing Suburb,1784.0,4,4.0,28.0,1,Average,3087000.0
+Surat,Tier-2 City,IT / Airport Corridor,2436.0,4,4.0,1.0,2,Good,10436000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,600.0,2,2.0,2.0,2,Average,5329000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,849.0,1,2.0,32.0,2,Average,2194000.0
+Surat,Tier-2 City,Outskirts / Rural Land,2001.0,3,2.0,31.0,2,Average,3430000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,2359.0,5,4.0,45.0,2,Poor,6875000.0
+Indore,Tier-2 City,Prime City Center,1395.0,1,2.0,,1,,7349000.0
+Coimbatore,Tier-2 City,Developing Suburb,611.0,2,3.0,43.0,1,Average,2136000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,2395.0,4,3.0,18.0,2,Average,15029000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1228.0,3,2.0,16.0,3,Poor,3038000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1462.0,3,2.0,30.0,2,Good,4598000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1816.0,3,2.0,37.0,2,Average,7785000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1303.0,2,2.0,20.0,2,Good,7794000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,1194.0,2,2.0,6.0,1,Average,4640000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1204.0,2,2.0,32.0,2,Average,5856000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,2616.0,4,4.0,3.0,1,Good,4488000.0
+Jaipur,Tier-2 City,Posh Residential Area,2253.0,5,4.0,16.0,1,Average,8928000.0
+Kochi,Tier-2 City,Developing Suburb,1949.0,4,4.0,26.0,2,Average,4920000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,600.0,1,2.0,6.0,2,Average,2079000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1951.0,3,2.0,1.0,1,Excellent,13920000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1923.0,2,2.0,2.0,2,Poor,6930000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,985.0,1,1.0,21.0,2,Good,5416000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1785.0,4,4.0,9.0,2,Average,4820000.0
+Surat,Tier-2 City,Developing Suburb,2197.0,5,4.0,11.0,2,Average,6108000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1946.0,2,2.0,30.0,1,Average,5288000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,1296.0,1,1.0,44.0,3,Excellent,2752000.0
+Indore,Tier-2 City,Prime City Center,1657.0,3,2.0,33.0,2,Average,6515000.0
+Coimbatore,Tier-2 City,Prime City Center,2030.0,3,2.0,34.0,2,Poor,5608000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1681.0,3,3.0,6.0,2,,7840000.0
+Mysuru,Tier-2 City,Posh Residential Area,2302.0,3,2.0,20.0,1,Average,6837000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1856.0,4,4.0,46.0,0,Average,3820000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2042.0,2,3.0,30.0,2,Good,20382000.0
+Surat,Tier-2 City,Posh Residential Area,2077.0,4,3.0,13.0,1,Poor,6041000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1095.0,3,2.0,33.0,2,Poor,4784000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,1676.0,4,4.0,30.0,1,Good,3756000.0
+Indore,Tier-2 City,Posh Residential Area,1477.0,3,3.0,44.0,1,Average,4879000.0
+Indore,Tier-2 City,Developing Suburb,2193.0,4,3.0,13.0,1,Average,5297000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1891.0,2,3.0,7.0,2,Average,7036000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,1552.0,3,2.0,22.0,1,Good,3479000.0
+Hyderabad,Tier-1 Metro,Prime City Center,983.0,3,2.0,45.0,2,Average,6309000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,820.0,2,,13.0,1,Average,2645000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1811.0,3,2.0,21.0,2,Average,4062000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1277.0,2,2.0,16.0,0,Good,7897000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1996.0,4,3.0,38.0,1,,7207000.0
+Kochi,Tier-2 City,Developing Suburb,796.0,1,1.0,17.0,2,,2877000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2478.0,4,3.0,27.0,2,Good,9128000.0
+Goa,Tier-2 City,Developing Suburb,1995.0,3,3.0,26.0,1,Good,7112000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1702.0,3,3.0,18.0,3,Average,4283000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2525.0,3,2.0,22.0,1,Average,4219000.0
+Nagpur,Tier-2 City,Outskirts / Rural Land,2143.0,3,2.0,9.0,1,Average,3534000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1403.0,1,1.0,3.0,1,Average,7166000.0
+Goa,Tier-2 City,Outskirts / Rural Land,1690.0,4,3.0,22.0,1,Average,3939000.0
+Davanagere,Tier-3 Town,Prime City Center,629.0,1,1.0,38.0,1,Good,2482000.0
+Jaipur,Tier-2 City,Prime City Center,2203.0,4,3.0,8.0,1,Average,10232000.0
+Shivamogga,Tier-3 Town,Prime City Center,1496.0,1,2.0,3.0,2,Average,4823000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,622.0,2,3.0,21.0,1,Good,10037000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1035.0,2,2.0,,2,Good,4806000.0
+Chennai,Tier-1 Metro,Prime City Center,2103.0,3,3.0,31.0,1,Poor,8832000.0
+Udupi,Tier-2 City,Prime City Center,2489.0,4,3.0,10.0,1,Good,9985000.0
+Nagpur,Tier-2 City,Outskirts / Rural Land,1661.0,3,2.0,35.0,0,Average,2363000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,1139.0,3,3.0,23.0,2,Good,5440000.0
+Davanagere,Tier-3 Town,Developing Suburb,911.0,3,2.0,21.0,2,Good,2677000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,2386.0,4,3.0,27.0,2,Good,3376000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1884.0,2,3.0,38.0,1,Good,3034000.0
+Mumbai,Tier-1 Metro,Prime City Center,1478.0,3,3.0,24.0,2,Poor,12591000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1354.0,2,3.0,8.0,2,Average,4130000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1999.0,3,3.0,18.0,0,Good,3862000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1985.0,3,3.0,16.0,1,Average,5808000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1184.0,3,2.0,28.0,1,Excellent,5177000.0
+Surat,Tier-2 City,Prime City Center,1056.0,1,1.0,27.0,2,Average,4833000.0
+Udupi,Tier-2 City,Posh Residential Area,1082.0,2,2.0,24.0,0,Average,3275000.0
+Surat,Tier-2 City,IT / Airport Corridor,1407.0,2,2.0,4.0,2,Average,5630000.0
+Goa,Tier-2 City,IT / Airport Corridor,1291.0,2,2.0,20.0,1,Average,6216000.0
+Udupi,Tier-2 City,IT / Airport Corridor,2491.0,3,2.0,17.0,1,Good,7003000.0
+Goa,Tier-2 City,Developing Suburb,1388.0,1,1.0,26.0,1,Good,4816000.0
+Kochi,Tier-2 City,Prime City Center,1000.0,3,2.0,3.0,2,Good,7253000.0
+Belagavi,Tier-2 City,Prime City Center,1029.0,3,3.0,12.0,0,Good,5149000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1554.0,3,2.0,40.0,0,Excellent,3021000.0
+Udupi,Tier-2 City,Developing Suburb,702.0,1,1.0,25.0,2,Good,2000000.0
+Goa,Tier-2 City,Prime City Center,1619.0,3,3.0,37.0,1,Poor,6573000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,955.0,2,3.0,24.0,1,Good,5488000.0
+Belagavi,Tier-2 City,Posh Residential Area,2252.0,5,4.0,32.0,1,Average,6061000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1711.0,2,2.0,17.0,1,Average,3525000.0
+Jaipur,Tier-2 City,Prime City Center,2753.0,6,4.0,13.0,0,Good,14536000.0
+Pune,Tier-1 Metro,Developing Suburb,1531.0,4,3.0,34.0,1,Average,5442000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,600.0,1,1.0,43.0,1,Poor,2319000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,2408.0,4,3.0,29.0,1,Average,10598000.0
+Mysuru,Tier-2 City,Developing Suburb,1911.0,2,2.0,24.0,3,Poor,2766000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1992.0,3,2.0,14.0,1,Excellent,20926000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1129.0,3,2.0,13.0,1,Poor,3383000.0
+Jaipur,Tier-2 City,Prime City Center,1628.0,2,3.0,13.0,1,Average,7664000.0
+Indore,Tier-2 City,Posh Residential Area,1747.0,3,3.0,11.0,1,Average,7047000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1526.0,3,2.0,12.0,2,Average,5882000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,748.0,1,1.0,30.0,2,Excellent,2614000.0
+Ballari,Tier-3 Town,Developing Suburb,3090.0,5,4.0,19.0,1,Poor,3541000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,2085.0,2,2.0,33.0,2,,4515000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1869.0,3,2.0,,0,Good,11156000.0
+Belagavi,Tier-2 City,Prime City Center,2333.0,3,2.0,36.0,3,Excellent,9010000.0
+Pune,Tier-1 Metro,Posh Residential Area,1985.0,3,2.0,34.0,2,Good,10912000.0
+Udupi,Tier-2 City,Posh Residential Area,1298.0,2,2.0,14.0,2,Good,5064000.0
+Ballari,Tier-3 Town,Developing Suburb,2300.0,4,3.0,45.0,0,Poor,2167000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2093.0,3,2.0,13.0,1,Average,18822000.0
+Mangaluru,Tier-2 City,Developing Suburb,1318.0,3,2.0,18.0,1,Average,3165000.0
+Jaipur,Tier-2 City,Developing Suburb,2061.0,3,2.0,10.0,1,Excellent,7106000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1525.0,3,,43.0,1,Average,3126000.0
+Mysuru,Tier-2 City,Developing Suburb,1758.0,3,2.0,35.0,3,Average,3475000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1962.0,2,2.0,21.0,1,Average,4612000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,2362.0,5,4.0,19.0,2,Poor,5200000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1314.0,2,2.0,44.0,2,Average,5185000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1840.0,4,3.0,27.0,2,Excellent,7658000.0
+Belagavi,Tier-2 City,Posh Residential Area,2698.0,5,4.0,37.0,0,Average,6394000.0
+Goa,Tier-2 City,Posh Residential Area,1558.0,4,,29.0,1,Good,9145000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1752.0,2,2.0,20.0,2,Good,6945000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,2697.0,5,5.0,16.0,2,Average,6948000.0
+Davanagere,Tier-3 Town,Prime City Center,1981.0,4,4.0,20.0,3,Average,6331000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,884.0,1,2.0,5.0,2,Average,1468000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1236.0,1,1.0,46.0,1,Average,3039000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2009.0,3,,41.0,1,Good,6646000.0
+Kolkata,Tier-1 Metro,Prime City Center,1870.0,3,2.0,36.0,0,Average,9224000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1735.0,3,2.0,13.0,2,Poor,5864000.0
+Coimbatore,Tier-2 City,Developing Suburb,2774.0,4,3.0,,2,Good,7950000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1329.0,2,3.0,27.0,2,Excellent,3449000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1611.0,2,2.0,26.0,3,Good,5433000.0
+Ballari,Tier-3 Town,Posh Residential Area,629.0,1,2.0,26.0,2,Good,2505000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,2254.0,4,3.0,29.0,1,Good,8421000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1235.0,1,1.0,26.0,1,Average,3938000.0
+Coimbatore,Tier-2 City,Developing Suburb,2200.0,4,3.0,28.0,2,Good,6046000.0
+Lucknow,Tier-2 City,Developing Suburb,2145.0,3,2.0,43.0,1,Average,3930000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,,4,3.0,34.0,1,Good,11522000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1988.0,4,3.0,29.0,1,Good,3221000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1465.0,1,1.0,18.0,1,Poor,2834000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1886.0,4,3.0,22.0,0,Good,17723000.0
+Nagpur,Tier-2 City,Posh Residential Area,,2,2.0,34.0,3,Excellent,6329000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1816.0,4,4.0,20.0,3,Average,3116000.0
+Surat,Tier-2 City,Prime City Center,1546.0,2,2.0,28.0,3,Good,7859000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,1613.0,3,2.0,46.0,0,Poor,1524000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1183.0,3,2.0,9.0,3,Good,8555000.0
+Davanagere,Tier-3 Town,Prime City Center,1806.0,2,2.0,28.0,3,Average,4976000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,2079.0,3,3.0,46.0,3,Good,6046000.0
+Mysuru,Tier-2 City,Developing Suburb,791.0,2,3.0,7.0,2,Excellent,3600000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,,1,1.0,30.0,2,Excellent,7882000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1737.0,2,2.0,26.0,0,Good,2367000.0
+Hyderabad,Tier-1 Metro,Outskirts / Rural Land,600.0,1,2.0,25.0,2,Average,2049000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2555.0,4,4.0,32.0,0,Excellent,28082000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1280.0,3,3.0,8.0,1,Poor,5342000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1162.0,3,3.0,8.0,3,Excellent,2969000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1542.0,4,3.0,15.0,1,Average,5709000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1721.0,2,2.0,43.0,0,Poor,8343000.0
+Kochi,Tier-2 City,Prime City Center,1257.0,3,2.0,3.0,3,Good,8643000.0
+Kochi,Tier-2 City,IT / Airport Corridor,2160.0,3,,2.0,3,Average,8432000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,1858.0,4,3.0,,1,Average,2869000.0
+Nagpur,Tier-2 City,Developing Suburb,1215.0,1,1.0,43.0,2,,2287000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1378.0,1,1.0,46.0,1,Poor,3599000.0
+Mumbai,Tier-1 Metro,Prime City Center,861.0,1,1.0,14.0,1,Average,11252000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,998.0,2,2.0,,1,Poor,1774000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1852.0,2,2.0,38.0,0,Average,1749000.0
+Mysuru,Tier-2 City,Posh Residential Area,1220.0,3,2.0,46.0,1,Poor,2965000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,2588.0,4,4.0,31.0,0,Good,12857000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1687.0,4,4.0,29.0,3,Average,9195000.0
+Mumbai,Tier-1 Metro,Developing Suburb,947.0,3,2.0,41.0,2,Excellent,7608000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,,1,1.0,45.0,2,Excellent,1465000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,2198.0,3,2.0,38.0,2,Average,4658000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1610.0,3,2.0,43.0,0,Good,8987000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,2166.0,3,2.0,2.0,3,Good,6095000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,1459.0,1,1.0,24.0,2,Excellent,2265000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1359.0,2,3.0,4.0,1,Good,10480000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2232.0,5,4.0,2.0,0,Poor,4247000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1204.0,2,2.0,4.0,2,Good,4215000.0
+Surat,Tier-2 City,Developing Suburb,1904.0,3,2.0,39.0,2,Good,4777000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1540.0,3,2.0,8.0,2,Good,9613000.0
+Bengaluru,Tier-1 Metro,Prime City Center,2107.0,4,3.0,22.0,0,Average,15379000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2596.0,5,5.0,31.0,0,Excellent,8471000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1446.0,2,2.0,12.0,2,Excellent,12695000.0
+Surat,Tier-2 City,Prime City Center,1365.0,2,2.0,30.0,2,Average,6163000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1996.0,2,2.0,29.0,0,Poor,3620000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1087.0,2,2.0,20.0,1,Average,9383000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,2491.0,4,3.0,32.0,2,Good,14290000.0
+Ballari,Tier-3 Town,Posh Residential Area,2402.0,4,3.0,30.0,2,Good,6366000.0
+Nagpur,Tier-2 City,Developing Suburb,1130.0,1,1.0,4.0,1,Good,3509000.0
+Ballari,Tier-3 Town,Posh Residential Area,827.0,1,1.0,42.0,1,Average,1882000.0
+Nagpur,Tier-2 City,Developing Suburb,1046.0,1,2.0,31.0,2,Good,2893000.0
+Jaipur,Tier-2 City,Developing Suburb,1054.0,3,2.0,32.0,3,Average,2954000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2067.0,3,2.0,5.0,1,Average,6770000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,2456.0,5,4.0,,1,Good,10724000.0
+Belagavi,Tier-2 City,Developing Suburb,2061.0,2,2.0,13.0,3,Excellent,5170000.0
+Chennai,Tier-1 Metro,Prime City Center,1527.0,2,2.0,28.0,1,Excellent,12924000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1828.0,2,2.0,39.0,2,Excellent,5434000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1198.0,2,2.0,37.0,2,Average,1756000.0
+Nagpur,Tier-2 City,Prime City Center,,4,3.0,42.0,1,Average,7551000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1875.0,3,2.0,21.0,2,Good,3691000.0
+Lucknow,Tier-2 City,Outskirts / Rural Land,2052.0,4,3.0,25.0,2,Excellent,5133000.0
+Mysuru,Tier-2 City,Prime City Center,1272.0,2,2.0,3.0,2,Average,5856000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1562.0,3,3.0,24.0,0,Average,5085000.0
+Kochi,Tier-2 City,IT / Airport Corridor,2027.0,3,3.0,34.0,3,Average,6248000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,2401.0,3,2.0,38.0,1,Good,9893000.0
+Mumbai,Tier-1 Metro,Prime City Center,1334.0,3,2.0,27.0,2,Average,14039000.0
+Shivamogga,Tier-3 Town,Prime City Center,2056.0,4,4.0,19.0,2,Average,6375000.0
+Udupi,Tier-2 City,Developing Suburb,1280.0,1,1.0,3.0,1,Poor,2024000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2751.0,4,3.0,10.0,2,Average,5203000.0
+Lucknow,Tier-2 City,Developing Suburb,1434.0,1,2.0,23.0,3,Excellent,4503000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1985.0,3,2.0,3.0,1,,5574000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1736.0,3,3.0,14.0,1,Good,13857000.0
+Mysuru,Tier-2 City,Developing Suburb,3005.0,6,5.0,27.0,3,Good,7103000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1770.0,3,2.0,17.0,1,Excellent,18371000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1382.0,1,2.0,3.0,0,Average,5586000.0
+Surat,Tier-2 City,Developing Suburb,1983.0,2,2.0,38.0,3,Excellent,5614000.0
+Chennai,Tier-1 Metro,Developing Suburb,1971.0,3,2.0,2.0,2,Good,8931000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1568.0,4,4.0,30.0,3,Excellent,3568000.0
+Jaipur,Tier-2 City,Prime City Center,1081.0,2,2.0,11.0,0,Excellent,7808000.0
+Kochi,Tier-2 City,Developing Suburb,1375.0,2,3.0,33.0,1,Average,3182000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2108.0,3,3.0,28.0,0,Poor,10809000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,741.0,1,2.0,40.0,2,Average,2348000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1521.0,3,3.0,44.0,2,Good,4167000.0
+Shivamogga,Tier-3 Town,Developing Suburb,2167.0,4,3.0,14.0,1,Average,3830000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1601.0,3,2.0,3.0,0,Average,2980000.0
+Belagavi,Tier-2 City,Prime City Center,2780.0,5,5.0,15.0,2,Average,9095000.0
+Chennai,Tier-1 Metro,Posh Residential Area,743.0,2,2.0,36.0,2,Poor,3529000.0
+Chennai,Tier-1 Metro,Developing Suburb,1150.0,3,2.0,5.0,0,Average,4807000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,600.0,1,1.0,45.0,3,Average,2938000.0
+Goa,Tier-2 City,Posh Residential Area,2687.0,4,4.0,21.0,1,Poor,9091000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1159.0,3,3.0,43.0,2,Average,8520000.0
+Udupi,Tier-2 City,Prime City Center,617.0,1,1.0,,2,Average,2605000.0
+Indore,Tier-2 City,Developing Suburb,1332.0,2,2.0,30.0,2,Average,3181000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,926.0,1,1.0,19.0,1,Excellent,7855000.0
+Belagavi,Tier-2 City,Prime City Center,1336.0,3,2.0,17.0,1,Good,5704000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1671.0,2,2.0,7.0,2,Average,4600000.0
+Indore,Tier-2 City,Posh Residential Area,2069.0,3,2.0,24.0,1,Average,7043000.0
+Ballari,Tier-3 Town,Posh Residential Area,1559.0,3,2.0,1.0,2,Good,5440000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1663.0,2,2.0,23.0,3,Excellent,6813000.0
+Kochi,Tier-2 City,Posh Residential Area,1348.0,2,2.0,18.0,3,,8249000.0
+Ballari,Tier-3 Town,Posh Residential Area,864.0,1,1.0,43.0,1,Good,2433000.0
+Nagpur,Tier-2 City,Developing Suburb,690.0,1,2.0,9.0,2,Average,2444000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1460.0,1,1.0,18.0,3,Average,3835000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1694.0,2,2.0,28.0,1,Poor,3352000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1422.0,1,1.0,20.0,1,Excellent,5280000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,709.0,1,1.0,18.0,0,Good,2517000.0
+Mangaluru,Tier-2 City,Developing Suburb,1755.0,3,,11.0,0,Good,4615000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,2497.0,5,4.0,12.0,2,Average,8297000.0
+Goa,Tier-2 City,Outskirts / Rural Land,1590.0,2,2.0,41.0,2,Good,3561000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1349.0,2,2.0,24.0,2,Average,4174000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,1619.0,4,4.0,8.0,2,Poor,9247000.0
+Coimbatore,Tier-2 City,Developing Suburb,1076.0,1,1.0,,2,Average,2927000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1042.0,3,2.0,3.0,2,Good,3660000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1885.0,3,3.0,,0,Average,7885000.0
+Goa,Tier-2 City,Posh Residential Area,2165.0,5,4.0,45.0,2,Excellent,12476000.0
+Davanagere,Tier-3 Town,Prime City Center,1574.0,2,3.0,34.0,1,Average,4259000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,624.0,2,3.0,7.0,2,Good,1926000.0
+Jaipur,Tier-2 City,Developing Suburb,1834.0,4,3.0,26.0,0,Good,5351000.0
+Nagpur,Tier-2 City,Outskirts / Rural Land,2725.0,4,4.0,16.0,3,Average,4471000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1523.0,3,3.0,11.0,3,Good,9947000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1558.0,3,3.0,9.0,1,Good,6627000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1196.0,3,2.0,20.0,2,Good,13809000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1900.0,3,2.0,11.0,2,Excellent,4679000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1301.0,3,3.0,24.0,1,Good,8037000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,2181.0,4,3.0,26.0,1,Average,3675000.0
+Pune,Tier-1 Metro,Posh Residential Area,1308.0,3,2.0,34.0,2,Good,7994000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1828.0,3,2.0,10.0,0,Average,5235000.0
+Udupi,Tier-2 City,Developing Suburb,1626.0,4,3.0,21.0,1,Average,3420000.0
+Kochi,Tier-2 City,IT / Airport Corridor,2459.0,5,4.0,7.0,1,Poor,6693000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1863.0,3,3.0,,1,Good,8963000.0
+Goa,Tier-2 City,Developing Suburb,2371.0,4,4.0,1.0,1,Good,10055000.0
+Pune,Tier-1 Metro,Posh Residential Area,1706.0,3,2.0,8.0,1,Average,9951000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1561.0,4,4.0,25.0,1,Good,9588000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1630.0,2,3.0,8.0,1,Excellent,7186000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1249.0,3,2.0,24.0,2,Average,3335000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,,4,3.0,17.0,3,Average,3466000.0
+Pune,Tier-1 Metro,Posh Residential Area,1291.0,2,3.0,29.0,0,Good,8409000.0
+Indore,Tier-2 City,Posh Residential Area,1708.0,2,2.0,5.0,2,Average,6814000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,2095.0,2,3.0,29.0,1,,2637000.0
+Udupi,Tier-2 City,IT / Airport Corridor,2473.0,4,4.0,1.0,2,Poor,5281000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,1735.0,3,2.0,37.0,1,Average,2802000.0
+Davanagere,Tier-3 Town,Prime City Center,2098.0,2,2.0,8.0,2,Good,7538000.0
+Udupi,Tier-2 City,IT / Airport Corridor,2036.0,2,2.0,17.0,2,Good,6037000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1451.0,2,2.0,21.0,1,Good,2764000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,2746.0,5,4.0,40.0,1,Excellent,7672000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1350.0,2,3.0,40.0,2,Good,7002000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1697.0,4,3.0,42.0,1,Good,8185000.0
+Indore,Tier-2 City,IT / Airport Corridor,2406.0,5,5.0,46.0,1,Poor,4638000.0
+Coimbatore,Tier-2 City,Prime City Center,2393.0,4,3.0,1.0,0,Good,13082000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1657.0,3,3.0,29.0,1,Poor,1902000.0
+Udupi,Tier-2 City,Developing Suburb,2165.0,4,3.0,34.0,1,Good,4442000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,1534.0,4,4.0,22.0,1,Average,4007000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1396.0,2,3.0,7.0,1,Good,6701000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1019.0,2,2.0,39.0,0,Average,3554000.0
+Mangaluru,Tier-2 City,Prime City Center,2026.0,2,3.0,37.0,2,Good,8144000.0
+Udupi,Tier-2 City,Posh Residential Area,2081.0,2,2.0,15.0,2,Excellent,7831000.0
+Nagpur,Tier-2 City,Posh Residential Area,1355.0,1,1.0,30.0,3,Average,4540000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1789.0,4,3.0,9.0,3,Excellent,13403000.0
+Davanagere,Tier-3 Town,Posh Residential Area,3029.0,5,5.0,32.0,3,Average,6868000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,2246.0,3,2.0,32.0,2,Good,3985000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1181.0,1,1.0,7.0,2,Excellent,7192000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2171.0,3,3.0,27.0,0,Average,5228000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1184.0,3,3.0,32.0,2,Excellent,2586000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,600.0,2,2.0,12.0,0,Average,3318000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,,3,2.0,41.0,2,Poor,2945000.0
+Udupi,Tier-2 City,Posh Residential Area,2463.0,4,3.0,17.0,1,Excellent,9461000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,2377.0,4,4.0,39.0,2,Poor,4989000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1846.0,2,3.0,16.0,0,Excellent,10225000.0
+Jaipur,Tier-2 City,Developing Suburb,1368.0,2,2.0,15.0,1,Excellent,4899000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1903.0,4,3.0,2.0,1,Average,10395000.0
+Mangaluru,Tier-2 City,Outskirts / Rural Land,1510.0,2,2.0,32.0,1,Good,2624000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1383.0,1,2.0,29.0,1,Average,3778000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,2202.0,4,3.0,34.0,0,Average,10318000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1376.0,2,2.0,23.0,1,Poor,2685000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2236.0,3,2.0,7.0,1,,5129000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1342.0,3,2.0,,2,Average,10117000.0
+Shivamogga,Tier-3 Town,Developing Suburb,2720.0,6,4.0,19.0,1,Average,4615000.0
+Surat,Tier-2 City,Prime City Center,797.0,1,1.0,36.0,1,Excellent,5217000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1152.0,2,3.0,41.0,3,Good,3038000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1569.0,3,2.0,22.0,2,Good,4437000.0
+Davanagere,Tier-3 Town,Posh Residential Area,618.0,2,2.0,46.0,1,Good,2230000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,,1,2.0,22.0,1,Good,2273000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,623.0,1,1.0,45.0,2,Average,1614000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1498.0,2,,15.0,1,Good,17505000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1511.0,3,,34.0,1,Excellent,9014000.0
+Surat,Tier-2 City,Outskirts / Rural Land,,3,3.0,14.0,2,Average,3558000.0
+Belagavi,Tier-2 City,Prime City Center,1548.0,2,2.0,15.0,0,Good,6096000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1806.0,3,3.0,23.0,2,Good,6407000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1416.0,2,2.0,20.0,1,Excellent,15093000.0
+Belagavi,Tier-2 City,Prime City Center,2022.0,2,2.0,43.0,2,Good,6132000.0
+Jaipur,Tier-2 City,Developing Suburb,1959.0,3,3.0,23.0,2,Average,4673000.0
+Mangaluru,Tier-2 City,Developing Suburb,1480.0,3,3.0,24.0,1,Average,3475000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1927.0,2,2.0,18.0,2,Poor,5053000.0
+Jaipur,Tier-2 City,Developing Suburb,1551.0,2,3.0,13.0,3,Good,5026000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,858.0,2,2.0,26.0,1,Poor,5714000.0
+Goa,Tier-2 City,Outskirts / Rural Land,2120.0,5,4.0,17.0,3,Excellent,7864000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,1178.0,2,2.0,21.0,0,Average,4236000.0
+Udupi,Tier-2 City,Posh Residential Area,2115.0,4,3.0,27.0,2,Average,5915000.0
+Goa,Tier-2 City,Developing Suburb,1818.0,3,2.0,31.0,1,Average,5284000.0
+Goa,Tier-2 City,Developing Suburb,1606.0,3,2.0,44.0,1,Good,5060000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,674.0,1,1.0,10.0,1,Average,4135000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2451.0,5,4.0,7.0,1,Average,8864000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1461.0,3,3.0,3.0,1,Average,13376000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1980.0,3,3.0,22.0,3,Average,3291000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,1591.0,2,3.0,24.0,2,Average,3053000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1509.0,2,2.0,3.0,0,Good,5793000.0
+Kochi,Tier-2 City,Developing Suburb,1750.0,3,2.0,46.0,0,Good,4341000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1664.0,3,3.0,14.0,2,Poor,2994000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1511.0,3,3.0,32.0,1,Good,5334000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1621.0,3,2.0,30.0,1,Excellent,8289000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1872.0,2,3.0,13.0,1,Good,14509000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1909.0,2,3.0,30.0,1,Good,5729000.0
+Chennai,Tier-1 Metro,Developing Suburb,1673.0,2,3.0,,1,Excellent,8517000.0
+Indore,Tier-2 City,Prime City Center,1973.0,3,2.0,3.0,2,Excellent,13037000.0
+Indore,Tier-2 City,Developing Suburb,1429.0,2,2.0,43.0,2,Good,3781000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,2807.0,5,4.0,,0,Average,8266000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2423.0,4,3.0,43.0,3,Good,10774000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,2046.0,4,3.0,,2,,9986000.0
+Indore,Tier-2 City,Posh Residential Area,640.0,1,1.0,1.0,1,Average,3309000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1965.0,3,3.0,38.0,1,,5136000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1475.0,3,2.0,24.0,0,Good,9480000.0
+Indore,Tier-2 City,Outskirts / Rural Land,1141.0,3,2.0,,1,Good,2992000.0
+Mangaluru,Tier-2 City,Prime City Center,1462.0,2,2.0,14.0,0,Average,6130000.0
+Mangaluru,Tier-2 City,Outskirts / Rural Land,1199.0,1,1.0,27.0,1,Good,2077000.0
+Kochi,Tier-2 City,Prime City Center,1914.0,3,3.0,43.0,0,Average,7515000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,2490.0,3,2.0,46.0,2,Average,2178000.0
+Shivamogga,Tier-3 Town,Outskirts / Rural Land,2080.0,3,3.0,5.0,2,Good,3357000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,3087.0,5,4.0,13.0,1,Average,8735000.0
+Surat,Tier-2 City,IT / Airport Corridor,842.0,1,1.0,,2,Average,3014000.0
+Indore,Tier-2 City,IT / Airport Corridor,1387.0,1,,26.0,3,Excellent,6268000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1160.0,1,1.0,23.0,2,Average,3760000.0
+Ballari,Tier-3 Town,Prime City Center,2289.0,3,2.0,32.0,1,Average,5550000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1535.0,3,2.0,12.0,1,Excellent,7912000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,1749.0,2,2.0,22.0,2,Good,11062000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1980.0,3,2.0,38.0,0,Good,4849000.0
+Mangaluru,Tier-2 City,Posh Residential Area,894.0,1,2.0,30.0,1,Excellent,4653000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1327.0,2,2.0,26.0,2,Average,3284000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,2169.0,3,3.0,34.0,2,Good,5346000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1365.0,2,2.0,44.0,2,Good,3718000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,759.0,1,1.0,43.0,1,Good,2900000.0
+Pune,Tier-1 Metro,Posh Residential Area,1181.0,2,2.0,43.0,0,Good,6541000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1501.0,3,2.0,,3,Good,6205000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,1737.0,3,2.0,19.0,0,Average,1992000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,1613.0,4,3.0,40.0,0,Average,2244000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,1331.0,3,2.0,21.0,1,Good,2198000.0
+Indore,Tier-2 City,Prime City Center,2138.0,3,3.0,36.0,2,Good,9433000.0
+Surat,Tier-2 City,Developing Suburb,1583.0,4,3.0,23.0,2,Good,4918000.0
+Goa,Tier-2 City,Developing Suburb,1759.0,3,3.0,4.0,3,Average,6578000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1358.0,2,2.0,37.0,0,Good,5423000.0
+Surat,Tier-2 City,Outskirts / Rural Land,2435.0,4,3.0,10.0,1,Good,5070000.0
+Kochi,Tier-2 City,Prime City Center,1446.0,1,1.0,34.0,1,Good,6752000.0
+Lucknow,Tier-2 City,Developing Suburb,1689.0,4,3.0,3.0,2,Good,5766000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,2188.0,3,3.0,5.0,1,Excellent,15504000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1796.0,3,2.0,8.0,0,Good,6552000.0
+Shivamogga,Tier-3 Town,Developing Suburb,1783.0,4,3.0,28.0,2,Good,3765000.0
+Udupi,Tier-2 City,IT / Airport Corridor,624.0,1,1.0,28.0,1,Good,2234000.0
+Davanagere,Tier-3 Town,Posh Residential Area,2004.0,3,2.0,35.0,1,Excellent,6078000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1679.0,3,2.0,25.0,2,,9841000.0
+Nagpur,Tier-2 City,Developing Suburb,1932.0,2,3.0,10.0,1,Good,5388000.0
+Surat,Tier-2 City,Prime City Center,1745.0,2,2.0,17.0,1,Good,9313000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1359.0,1,2.0,1.0,1,Good,4650000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,2115.0,4,4.0,35.0,1,Average,4201000.0
+Goa,Tier-2 City,Developing Suburb,1753.0,3,2.0,18.0,0,Average,5497000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,980.0,2,2.0,26.0,2,Excellent,4515000.0
+Lucknow,Tier-2 City,Developing Suburb,2330.0,4,3.0,36.0,1,,5612000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,906.0,2,2.0,10.0,3,Good,4549000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,2118.0,5,4.0,29.0,1,Excellent,4559000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,2423.0,4,4.0,3.0,1,Good,6908000.0
+Mysuru,Tier-2 City,Posh Residential Area,1075.0,3,2.0,20.0,1,Good,4835000.0
+Belagavi,Tier-2 City,Posh Residential Area,1586.0,3,2.0,10.0,2,Good,5801000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1538.0,3,2.0,35.0,1,Good,8172000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1561.0,2,2.0,24.0,2,Average,8797000.0
+Mysuru,Tier-2 City,Prime City Center,2602.0,4,4.0,13.0,2,Average,9902000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1081.0,2,2.0,9.0,3,Average,4826000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1491.0,1,1.0,24.0,2,Average,7108000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2432.0,3,2.0,22.0,0,Good,8649000.0
+Nagpur,Tier-2 City,Outskirts / Rural Land,1482.0,1,2.0,43.0,2,,1890000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1163.0,3,2.0,17.0,3,Average,3230000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1787.0,3,3.0,17.0,3,Average,14322000.0
+Indore,Tier-2 City,Developing Suburb,2069.0,4,3.0,34.0,0,Poor,3195000.0
+Coimbatore,Tier-2 City,Prime City Center,1446.0,1,1.0,5.0,2,Good,8048000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1938.0,3,2.0,33.0,1,Excellent,11365000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,934.0,2,2.0,39.0,1,Good,4562000.0
+Chennai,Tier-1 Metro,Posh Residential Area,963.0,2,2.0,23.0,2,Average,6045000.0
+Jaipur,Tier-2 City,Developing Suburb,1421.0,3,2.0,29.0,3,Poor,2727000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1957.0,4,3.0,12.0,2,Average,8666000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,2046.0,3,2.0,22.0,2,Good,5249000.0
+Shivamogga,Tier-3 Town,Prime City Center,1035.0,3,2.0,30.0,0,Average,3385000.0
+Indore,Tier-2 City,Posh Residential Area,2027.0,2,2.0,15.0,0,Good,8634000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,1737.0,2,3.0,23.0,2,Average,3748000.0
+Surat,Tier-2 City,Posh Residential Area,1193.0,3,2.0,40.0,1,Good,5064000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,956.0,2,2.0,34.0,2,Average,2423000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1770.0,3,2.0,20.0,1,Average,5256000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,2321.0,5,,42.0,1,,11070000.0
+Davanagere,Tier-3 Town,Prime City Center,1668.0,3,3.0,11.0,1,Average,5415000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1164.0,2,2.0,21.0,1,Average,2963000.0
+Coimbatore,Tier-2 City,Developing Suburb,679.0,1,1.0,5.0,3,Good,2869000.0
+Mysuru,Tier-2 City,Posh Residential Area,2445.0,4,4.0,2.0,1,Good,9902000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,2192.0,4,4.0,16.0,1,Good,23954000.0
+Lucknow,Tier-2 City,Prime City Center,1807.0,2,2.0,,2,Average,6559000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,2419.0,3,3.0,1.0,1,Average,8137000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,1766.0,3,2.0,21.0,2,Average,3403000.0
+Indore,Tier-2 City,Prime City Center,1374.0,3,3.0,25.0,0,Poor,4827000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,,2,2.0,35.0,1,Excellent,17357000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,1219.0,2,2.0,15.0,3,Good,4301000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1132.0,2,,20.0,2,Average,5007000.0
+Kochi,Tier-2 City,IT / Airport Corridor,2051.0,3,,14.0,1,,8530000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2095.0,4,4.0,27.0,2,Average,15093000.0
+Shivamogga,Tier-3 Town,Developing Suburb,988.0,2,2.0,8.0,3,Excellent,3241000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1007.0,2,2.0,6.0,1,Average,4258000.0
+Coimbatore,Tier-2 City,Outskirts / Rural Land,1419.0,2,2.0,7.0,0,Poor,2101000.0
+Mysuru,Tier-2 City,Developing Suburb,1280.0,2,2.0,34.0,1,Good,2914000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1898.0,3,2.0,33.0,0,Good,12866000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1675.0,3,,3.0,1,Good,10656000.0
+Nagpur,Tier-2 City,Prime City Center,2256.0,4,4.0,7.0,2,Poor,7525000.0
+Belagavi,Tier-2 City,Posh Residential Area,1815.0,3,2.0,25.0,0,Average,4829000.0
+Mangaluru,Tier-2 City,Outskirts / Rural Land,1315.0,2,2.0,29.0,2,Average,2136000.0
+Udupi,Tier-2 City,Posh Residential Area,667.0,2,2.0,18.0,1,Average,2584000.0
+Indore,Tier-2 City,Posh Residential Area,1743.0,2,2.0,4.0,2,Excellent,9851000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,761.0,2,3.0,31.0,2,Poor,1235000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1308.0,1,1.0,1.0,1,Average,4728000.0
+Ballari,Tier-3 Town,Prime City Center,1275.0,3,2.0,12.0,0,Good,4996000.0
+Indore,Tier-2 City,Posh Residential Area,1386.0,1,1.0,13.0,0,,5070000.0
+Surat,Tier-2 City,Posh Residential Area,966.0,1,1.0,44.0,2,Good,4129000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1273.0,1,1.0,43.0,1,Good,1919000.0
+Kochi,Tier-2 City,Prime City Center,2246.0,3,2.0,42.0,0,Average,8236000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,2244.0,4,3.0,37.0,3,Excellent,6573000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,2447.0,5,4.0,18.0,3,Good,12470000.0
+Belagavi,Tier-2 City,Posh Residential Area,1655.0,2,2.0,15.0,1,Average,4667000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1791.0,4,3.0,16.0,0,Average,8867000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,,4,3.0,45.0,2,Average,14756000.0
+Mangaluru,Tier-2 City,Posh Residential Area,885.0,1,1.0,35.0,2,Good,3475000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,2069.0,4,4.0,20.0,0,Good,7354000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,2327.0,4,3.0,42.0,0,Good,7413000.0
+Nagpur,Tier-2 City,Prime City Center,1188.0,3,2.0,10.0,2,Excellent,8391000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,2369.0,3,2.0,20.0,3,Good,5892000.0
+Mysuru,Tier-2 City,Developing Suburb,2720.0,5,4.0,24.0,2,Good,6345000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,2054.0,4,3.0,14.0,1,Average,7579000.0
+Mysuru,Tier-2 City,Prime City Center,1959.0,3,3.0,43.0,1,Good,7107000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1068.0,2,2.0,26.0,2,Poor,2359000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,2206.0,5,4.0,23.0,1,Good,5536000.0
+Lucknow,Tier-2 City,Prime City Center,1117.0,3,2.0,3.0,1,Average,6181000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1842.0,3,3.0,16.0,1,Poor,13104000.0
+Udupi,Tier-2 City,Prime City Center,1895.0,3,2.0,3.0,1,Poor,5007000.0
+Nagpur,Tier-2 City,Developing Suburb,600.0,1,1.0,23.0,1,Average,1997000.0
+Surat,Tier-2 City,Prime City Center,1861.0,2,3.0,37.0,2,Good,8595000.0
+Goa,Tier-2 City,Prime City Center,3013.0,4,4.0,45.0,2,Average,13387000.0
+Surat,Tier-2 City,Developing Suburb,600.0,2,3.0,16.0,3,Good,2985000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1622.0,4,3.0,22.0,2,Average,5982000.0
+Kalaburagi,Tier-3 Town,Prime City Center,638.0,2,2.0,43.0,1,Good,2583000.0
+Ballari,Tier-3 Town,Prime City Center,1185.0,2,2.0,36.0,1,Average,3330000.0
+Hyderabad,Tier-1 Metro,Prime City Center,647.0,1,1.0,30.0,1,Average,5126000.0
+Indore,Tier-2 City,Posh Residential Area,,4,3.0,3.0,0,Good,8609000.0
+Chennai,Tier-1 Metro,Developing Suburb,2063.0,3,3.0,45.0,3,Average,5917000.0
+Chennai,Tier-1 Metro,Prime City Center,1863.0,2,3.0,41.0,0,Poor,7189000.0
+Jaipur,Tier-2 City,Prime City Center,1166.0,2,2.0,38.0,1,Average,5030000.0
+Pune,Tier-1 Metro,Developing Suburb,1333.0,2,2.0,42.0,2,Average,4265000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1792.0,3,2.0,27.0,1,,6364000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1183.0,2,3.0,18.0,2,Average,3092000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,959.0,2,2.0,26.0,1,Good,4191000.0
+Ballari,Tier-3 Town,Posh Residential Area,1526.0,3,3.0,38.0,1,Good,4274000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,1159.0,1,1.0,19.0,1,Average,4225000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1864.0,4,3.0,39.0,3,Excellent,7848000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2325.0,4,4.0,16.0,1,Good,20620000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,3001.0,6,4.0,27.0,1,Good,4062000.0
+Kolkata,Tier-1 Metro,Prime City Center,1826.0,3,2.0,20.0,1,Good,12340000.0
+Belagavi,Tier-2 City,Developing Suburb,1986.0,3,3.0,39.0,0,Good,3588000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1338.0,2,2.0,26.0,1,Good,10340000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,1371.0,2,2.0,,2,Average,4442000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,2318.0,3,2.0,24.0,2,Poor,3892000.0
+Davanagere,Tier-3 Town,Developing Suburb,1506.0,3,2.0,41.0,2,Poor,1753000.0
+Udupi,Tier-2 City,Prime City Center,1688.0,3,3.0,44.0,0,Average,4782000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,2286.0,4,4.0,42.0,1,Average,4999000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1510.0,3,3.0,38.0,0,Average,4666000.0
+Nagpur,Tier-2 City,Developing Suburb,2430.0,4,3.0,40.0,0,Average,4738000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1948.0,3,2.0,,1,Good,6651000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,1887.0,4,3.0,8.0,1,Excellent,9565000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,1313.0,2,3.0,42.0,2,Excellent,12376000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1915.0,3,,36.0,2,Average,4022000.0
+Goa,Tier-2 City,IT / Airport Corridor,1427.0,2,2.0,32.0,2,Good,7032000.0
+Mangaluru,Tier-2 City,Prime City Center,,4,4.0,13.0,2,Excellent,11446000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1597.0,3,2.0,34.0,0,Average,4219000.0
+Ballari,Tier-3 Town,Developing Suburb,2153.0,4,3.0,40.0,1,Average,3083000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,1633.0,3,2.0,7.0,1,Excellent,5903000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2710.0,5,,41.0,1,Good,14527000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,,3,2.0,8.0,1,Average,4563000.0
+Davanagere,Tier-3 Town,Developing Suburb,1372.0,3,3.0,17.0,0,Average,2646000.0
+Surat,Tier-2 City,Developing Suburb,1830.0,3,2.0,,1,,4208000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,2210.0,4,4.0,22.0,2,Good,5943000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2206.0,4,3.0,19.0,2,Good,8714000.0
+Goa,Tier-2 City,Developing Suburb,1737.0,4,3.0,27.0,1,Average,5605000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1826.0,2,3.0,8.0,1,Average,10827000.0
+Belagavi,Tier-2 City,Prime City Center,1827.0,4,4.0,44.0,1,Good,6102000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1090.0,2,2.0,42.0,2,Good,4230000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,2183.0,3,3.0,46.0,0,Average,3046000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,996.0,2,3.0,32.0,2,Excellent,6221000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,1090.0,3,2.0,21.0,2,Poor,1727000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1679.0,2,2.0,44.0,1,Average,3918000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1484.0,1,2.0,7.0,0,Good,6268000.0
+Ballari,Tier-3 Town,Prime City Center,2064.0,3,2.0,6.0,0,,6161000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1883.0,3,2.0,5.0,1,Good,15558000.0
+Bengaluru,Tier-1 Metro,Prime City Center,1722.0,4,4.0,13.0,2,Good,17049000.0
+Pune,Tier-1 Metro,Posh Residential Area,1065.0,2,2.0,42.0,1,Good,6258000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1664.0,2,2.0,,1,Average,6296000.0
+Ballari,Tier-3 Town,Posh Residential Area,1623.0,3,3.0,34.0,3,Average,3940000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1766.0,3,2.0,4.0,1,Average,3341000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1426.0,3,3.0,46.0,0,Good,3273000.0
+Goa,Tier-2 City,Outskirts / Rural Land,,3,3.0,25.0,1,Good,4735000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1470.0,3,2.0,32.0,2,Good,8376000.0
+Nagpur,Tier-2 City,Posh Residential Area,1873.0,3,2.0,,2,Good,8069000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2064.0,3,2.0,29.0,1,Excellent,13945000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1372.0,2,2.0,38.0,3,Good,13761000.0
+Jaipur,Tier-2 City,Posh Residential Area,1248.0,1,,46.0,2,Average,3930000.0
+Goa,Tier-2 City,Developing Suburb,1898.0,3,2.0,4.0,0,Average,6617000.0
+Ballari,Tier-3 Town,Prime City Center,963.0,2,2.0,38.0,2,Good,3484000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,2228.0,3,2.0,24.0,0,Average,12770000.0
+Goa,Tier-2 City,Posh Residential Area,1656.0,4,3.0,4.0,2,Poor,7184000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1590.0,3,2.0,2.0,1,Good,6150000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1934.0,4,3.0,,2,Good,3294000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1902.0,2,2.0,33.0,1,,7604000.0
+Indore,Tier-2 City,Prime City Center,,4,3.0,9.0,2,Good,9654000.0
+Kochi,Tier-2 City,Developing Suburb,2107.0,4,3.0,7.0,1,Good,6917000.0
+Goa,Tier-2 City,Developing Suburb,1300.0,2,2.0,,2,Average,4302000.0
+Surat,Tier-2 City,IT / Airport Corridor,2020.0,4,4.0,31.0,1,Poor,4682000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,1089.0,2,2.0,18.0,3,Average,2788000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,1916.0,3,2.0,3.0,2,Good,6039000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,1480.0,1,1.0,36.0,1,Good,3406000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,968.0,2,2.0,41.0,3,Excellent,2521000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1783.0,3,2.0,44.0,1,Good,15344000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,1632.0,3,3.0,33.0,2,Average,3548000.0
+Surat,Tier-2 City,Outskirts / Rural Land,848.0,2,2.0,45.0,2,Average,1652000.0
+Pune,Tier-1 Metro,Prime City Center,600.0,2,3.0,15.0,0,Good,6430000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1571.0,4,3.0,16.0,3,Average,7090000.0
+Chennai,Tier-1 Metro,Outskirts / Rural Land,2491.0,5,4.0,36.0,1,Average,5405000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,1817.0,3,2.0,25.0,1,Average,5542000.0
+Mysuru,Tier-2 City,Posh Residential Area,1302.0,1,1.0,,2,Poor,2516000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2213.0,5,4.0,16.0,2,Average,10754000.0
+Chennai,Tier-1 Metro,Posh Residential Area,2122.0,3,2.0,14.0,0,Average,11183000.0
+Lucknow,Tier-2 City,IT / Airport Corridor,2311.0,4,3.0,23.0,0,Average,6865000.0
+Coimbatore,Tier-2 City,Prime City Center,2006.0,3,2.0,46.0,2,Average,7162000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,2111.0,5,4.0,3.0,0,Good,13413000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,2030.0,3,2.0,32.0,3,Good,6876000.0
+Mangaluru,Tier-2 City,Developing Suburb,1402.0,1,1.0,10.0,2,Average,3196000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,799.0,1,1.0,20.0,1,Good,3221000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1379.0,2,3.0,9.0,1,Average,6185000.0
+Coimbatore,Tier-2 City,Developing Suburb,2225.0,5,4.0,20.0,1,Good,6376000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1452.0,1,1.0,3.0,1,Excellent,7508000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1574.0,2,2.0,35.0,2,Good,9549000.0
+Ballari,Tier-3 Town,Prime City Center,1044.0,2,3.0,44.0,3,Good,3755000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,1363.0,3,2.0,17.0,2,Average,3291000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1645.0,3,2.0,15.0,1,Poor,11459000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1906.0,3,2.0,24.0,1,Excellent,10377000.0
+Coimbatore,Tier-2 City,Developing Suburb,1411.0,2,2.0,45.0,2,Average,2843000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1375.0,2,2.0,40.0,2,Average,4175000.0
+Mumbai,Tier-1 Metro,Prime City Center,2088.0,4,3.0,13.0,2,Good,27278000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1819.0,2,3.0,15.0,0,Good,9650000.0
+Ballari,Tier-3 Town,IT / Airport Corridor,,3,2.0,8.0,2,Excellent,6173000.0
+Hubli-Dharwad,Tier-2 City,Developing Suburb,2445.0,5,4.0,15.0,1,Average,5019000.0
+Lucknow,Tier-2 City,Posh Residential Area,1387.0,3,2.0,4.0,2,Excellent,8188000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,1625.0,3,2.0,4.0,2,Poor,5539000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1937.0,3,2.0,33.0,2,Poor,10027000.0
+Lucknow,Tier-2 City,Developing Suburb,1197.0,3,2.0,44.0,1,Good,3274000.0
+Goa,Tier-2 City,IT / Airport Corridor,1769.0,2,2.0,1.0,2,Poor,6177000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1662.0,3,2.0,15.0,0,Average,5585000.0
+Jaipur,Tier-2 City,Posh Residential Area,3094.0,5,,4.0,2,Good,14213000.0
+Coimbatore,Tier-2 City,Prime City Center,1702.0,3,2.0,11.0,0,Average,7809000.0
+Kalaburagi,Tier-3 Town,Prime City Center,2252.0,5,4.0,30.0,1,Average,5926000.0
+Udupi,Tier-2 City,Prime City Center,2082.0,3,2.0,44.0,0,Average,5459000.0
+Kochi,Tier-2 City,IT / Airport Corridor,1049.0,1,2.0,37.0,2,Average,3760000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,845.0,2,2.0,7.0,2,Average,5044000.0
+Pune,Tier-1 Metro,Posh Residential Area,1778.0,2,2.0,29.0,2,Good,10321000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,2304.0,5,5.0,44.0,2,Good,5648000.0
+Chennai,Tier-1 Metro,Prime City Center,1800.0,2,2.0,,2,Average,12293000.0
+Jaipur,Tier-2 City,Developing Suburb,1691.0,4,4.0,37.0,0,Good,4878000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1502.0,2,2.0,38.0,2,Average,4359000.0
+Kalaburagi,Tier-3 Town,Posh Residential Area,962.0,3,2.0,1.0,2,Average,3358000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1151.0,1,1.0,1.0,0,Good,5479000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,806.0,2,3.0,36.0,1,Average,2267000.0
+Kochi,Tier-2 City,Posh Residential Area,1076.0,1,1.0,14.0,1,Excellent,6731000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,1376.0,2,3.0,11.0,0,Average,2779000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,,3,2.0,21.0,1,Good,7755000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1419.0,3,3.0,20.0,0,Average,2147000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1783.0,2,2.0,9.0,2,Average,9237000.0
+Mysuru,Tier-2 City,Developing Suburb,1720.0,3,2.0,25.0,1,Average,3592000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,1910.0,4,4.0,21.0,1,Good,10971000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1112.0,3,3.0,25.0,3,Good,7108000.0
+Nagpur,Tier-2 City,Posh Residential Area,2201.0,5,4.0,42.0,1,Excellent,9425000.0
+Coimbatore,Tier-2 City,Developing Suburb,918.0,2,2.0,12.0,1,Average,2808000.0
+Indore,Tier-2 City,IT / Airport Corridor,1417.0,1,1.0,45.0,2,Average,3681000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1639.0,2,2.0,12.0,1,Average,5234000.0
+Delhi NCR,Tier-1 Metro,Posh Residential Area,2045.0,4,3.0,38.0,0,Good,15296000.0
+Coimbatore,Tier-2 City,Outskirts / Rural Land,2367.0,5,4.0,29.0,0,Excellent,5316000.0
+Nagpur,Tier-2 City,Prime City Center,2049.0,4,3.0,4.0,3,Average,9878000.0
+Mangaluru,Tier-2 City,Developing Suburb,2386.0,4,4.0,35.0,2,Good,5536000.0
+Goa,Tier-2 City,Developing Suburb,1219.0,3,2.0,44.0,2,Average,4170000.0
+Mangaluru,Tier-2 City,Developing Suburb,2269.0,4,3.0,29.0,3,Good,5491000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,2180.0,3,2.0,9.0,3,Excellent,12785000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,600.0,1,1.0,40.0,2,Average,4602000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,1535.0,4,3.0,14.0,2,Average,2482000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1963.0,3,,41.0,1,Excellent,8241000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,1382.0,3,2.0,29.0,0,Excellent,10558000.0
+Lucknow,Tier-2 City,Developing Suburb,1085.0,3,3.0,2.0,2,Good,4363000.0
+Pune,Tier-1 Metro,Developing Suburb,2749.0,6,4.0,25.0,2,Good,10413000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1708.0,4,4.0,8.0,3,Average,5953000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1722.0,4,4.0,38.0,1,Good,6261000.0
+Kochi,Tier-2 City,Developing Suburb,969.0,1,2.0,12.0,2,Good,3636000.0
+Goa,Tier-2 City,Prime City Center,1332.0,2,2.0,24.0,2,Good,9570000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,1183.0,2,2.0,35.0,1,Average,3831000.0
+Surat,Tier-2 City,Prime City Center,2211.0,5,4.0,23.0,2,Average,9823000.0
+Chennai,Tier-1 Metro,Posh Residential Area,1912.0,3,2.0,7.0,1,Average,11314000.0
+Davanagere,Tier-3 Town,Prime City Center,1353.0,1,1.0,38.0,1,Average,3463000.0
+Hyderabad,Tier-1 Metro,Prime City Center,1941.0,3,2.0,34.0,1,Poor,8010000.0
+Belagavi,Tier-2 City,Outskirts / Rural Land,1518.0,4,3.0,7.0,1,Average,2802000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,1772.0,2,2.0,,1,Average,10387000.0
+Mysuru,Tier-2 City,Posh Residential Area,1769.0,2,2.0,30.0,2,Average,5175000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,1869.0,3,3.0,40.0,1,Good,10374000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,1806.0,4,3.0,30.0,1,Average,5330000.0
+Indore,Tier-2 City,IT / Airport Corridor,1869.0,3,2.0,23.0,0,Poor,4248000.0
+Davanagere,Tier-3 Town,Posh Residential Area,2303.0,4,3.0,45.0,1,Average,4808000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1983.0,3,3.0,12.0,1,,6902000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,1475.0,2,2.0,19.0,1,Good,3273000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1599.0,3,2.0,28.0,2,Average,3981000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,2290.0,4,3.0,14.0,2,Good,22059000.0
+Davanagere,Tier-3 Town,Posh Residential Area,1708.0,2,,26.0,1,Excellent,5554000.0
+Ballari,Tier-3 Town,Developing Suburb,1456.0,2,2.0,37.0,0,Good,2471000.0
+Mysuru,Tier-2 City,Posh Residential Area,1322.0,3,3.0,,1,Good,6176000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1792.0,4,4.0,2.0,1,Excellent,8399000.0
+Nagpur,Tier-2 City,Posh Residential Area,1205.0,1,2.0,,2,Good,4826000.0
+Surat,Tier-2 City,Outskirts / Rural Land,2318.0,5,5.0,9.0,2,Poor,3474000.0
+Indore,Tier-2 City,Posh Residential Area,1110.0,3,2.0,41.0,2,Average,4136000.0
+Hyderabad,Tier-1 Metro,Developing Suburb,,4,4.0,5.0,0,Excellent,12220000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1502.0,2,2.0,12.0,3,Average,10763000.0
+Belagavi,Tier-2 City,Posh Residential Area,1090.0,2,2.0,29.0,0,Poor,2341000.0
+Indore,Tier-2 City,Developing Suburb,1748.0,2,,,2,Good,4707000.0
+Kolkata,Tier-1 Metro,Posh Residential Area,1154.0,2,2.0,42.0,2,Good,6529000.0
+Jaipur,Tier-2 City,Developing Suburb,1668.0,3,2.0,22.0,2,Average,4194000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1350.0,2,2.0,36.0,1,Good,5396000.0
+Pune,Tier-1 Metro,Developing Suburb,2141.0,5,4.0,37.0,1,Average,6526000.0
+Surat,Tier-2 City,Prime City Center,1721.0,2,3.0,30.0,1,Good,8068000.0
+Surat,Tier-2 City,Developing Suburb,1032.0,3,2.0,11.0,1,Average,3255000.0
+Hubli-Dharwad,Tier-2 City,Posh Residential Area,1340.0,2,2.0,21.0,0,Average,4172000.0
+Jaipur,Tier-2 City,Outskirts / Rural Land,2017.0,2,3.0,16.0,2,Good,4234000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,2319.0,4,3.0,15.0,1,Average,5268000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,1626.0,4,4.0,26.0,2,Good,9340000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,1107.0,2,2.0,29.0,0,Average,3625000.0
+Delhi NCR,Tier-1 Metro,IT / Airport Corridor,2198.0,4,4.0,29.0,2,Average,13918000.0
+Hyderabad,Tier-1 Metro,Prime City Center,2014.0,3,2.0,46.0,0,Good,12268000.0
+Mangaluru,Tier-2 City,Developing Suburb,2329.0,4,3.0,33.0,2,Average,4565000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1801.0,4,3.0,39.0,1,Average,10046000.0
+Coimbatore,Tier-2 City,IT / Airport Corridor,1379.0,2,2.0,,1,Average,4113000.0
+Goa,Tier-2 City,Developing Suburb,1919.0,4,4.0,32.0,2,Good,6948000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1820.0,3,2.0,13.0,1,,11295000.0
+Surat,Tier-2 City,Posh Residential Area,1351.0,1,1.0,11.0,1,Excellent,7201000.0
+Shivamogga,Tier-3 Town,IT / Airport Corridor,1753.0,3,2.0,46.0,1,Average,3235000.0
+Jaipur,Tier-2 City,Posh Residential Area,1549.0,4,4.0,26.0,1,Average,6075000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,2037.0,3,,5.0,1,Average,5207000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1906.0,3,3.0,46.0,1,Good,15918000.0
+Surat,Tier-2 City,Posh Residential Area,1103.0,2,2.0,15.0,2,Average,4966000.0
+Nagpur,Tier-2 City,Posh Residential Area,1051.0,1,1.0,27.0,2,Excellent,5409000.0
+Belagavi,Tier-2 City,Developing Suburb,1603.0,3,2.0,11.0,0,Average,3372000.0
+Davanagere,Tier-3 Town,Prime City Center,1667.0,4,4.0,8.0,2,Excellent,8259000.0
+Jaipur,Tier-2 City,Posh Residential Area,2046.0,3,3.0,17.0,1,Good,9301000.0
+Bengaluru,Tier-1 Metro,Outskirts / Rural Land,1917.0,2,2.0,40.0,1,Good,5286000.0
+Mangaluru,Tier-2 City,Prime City Center,2409.0,5,4.0,25.0,1,Average,9050000.0
+Indore,Tier-2 City,IT / Airport Corridor,1407.0,2,3.0,2.0,2,Poor,4228000.0
+Ballari,Tier-3 Town,Developing Suburb,1377.0,2,2.0,37.0,1,Average,1895000.0
+Udupi,Tier-2 City,Outskirts / Rural Land,1151.0,2,2.0,39.0,2,Average,1577000.0
+Surat,Tier-2 City,Developing Suburb,2040.0,2,2.0,20.0,0,Poor,3139000.0
+Lucknow,Tier-2 City,Developing Suburb,1661.0,2,2.0,37.0,3,Good,3912000.0
+Chennai,Tier-1 Metro,Developing Suburb,686.0,1,1.0,33.0,2,,2622000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1755.0,2,2.0,1.0,1,Good,5466000.0
+Pune,Tier-1 Metro,Developing Suburb,1788.0,2,2.0,36.0,2,Good,6397000.0
+Hubli-Dharwad,Tier-2 City,Prime City Center,1575.0,3,3.0,41.0,2,Average,4979000.0
+Kalaburagi,Tier-3 Town,Outskirts / Rural Land,1804.0,2,2.0,26.0,0,Excellent,2338000.0
+Chennai,Tier-1 Metro,IT / Airport Corridor,1015.0,1,2.0,14.0,1,Average,5624000.0
+Bengaluru,Tier-1 Metro,IT / Airport Corridor,2503.0,4,3.0,28.0,0,Average,12362000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1848.0,2,2.0,8.0,2,Average,17853000.0
+Pune,Tier-1 Metro,Developing Suburb,728.0,1,1.0,23.0,2,Good,3603000.0
+Surat,Tier-2 City,Prime City Center,1647.0,3,3.0,29.0,1,Poor,5129000.0
+Delhi NCR,Tier-1 Metro,Outskirts / Rural Land,1861.0,3,2.0,12.0,0,Average,6201000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,1071.0,2,3.0,4.0,1,Good,6709000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1927.0,3,2.0,10.0,1,Average,6731000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,2524.0,5,4.0,28.0,2,Good,4571000.0
+Ballari,Tier-3 Town,Developing Suburb,1315.0,3,3.0,23.0,3,Excellent,3659000.0
+Indore,Tier-2 City,IT / Airport Corridor,1873.0,3,2.0,13.0,1,Excellent,8613000.0
+Mysuru,Tier-2 City,Posh Residential Area,1758.0,3,2.0,25.0,1,Poor,4051000.0
+Surat,Tier-2 City,Posh Residential Area,2154.0,3,3.0,43.0,1,Average,6566000.0
+Indore,Tier-2 City,Posh Residential Area,1593.0,4,3.0,37.0,2,Average,5542000.0
+Lucknow,Tier-2 City,Posh Residential Area,1095.0,2,2.0,45.0,1,Average,3662000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,2120.0,3,3.0,39.0,1,Average,3784000.0
+Nagpur,Tier-2 City,Prime City Center,1126.0,1,1.0,14.0,2,Average,5315000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,2591.0,4,4.0,9.0,0,Excellent,5756000.0
+Mangaluru,Tier-2 City,Posh Residential Area,1942.0,4,3.0,4.0,1,Excellent,10108000.0
+Udupi,Tier-2 City,IT / Airport Corridor,1339.0,2,3.0,19.0,2,Poor,2758000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,2226.0,5,,37.0,1,Average,5908000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1645.0,3,3.0,2.0,1,Average,3571000.0
+Nagpur,Tier-2 City,Posh Residential Area,1535.0,3,2.0,46.0,1,Average,4631000.0
+Mysuru,Tier-2 City,IT / Airport Corridor,1296.0,2,2.0,13.0,1,Good,4807000.0
+Belagavi,Tier-2 City,Posh Residential Area,673.0,2,2.0,44.0,0,Good,2404000.0
+Kolkata,Tier-1 Metro,Prime City Center,1964.0,4,3.0,38.0,3,Excellent,14095000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,803.0,1,2.0,42.0,0,Good,6040000.0
+Indore,Tier-2 City,IT / Airport Corridor,1237.0,1,2.0,5.0,2,Good,5422000.0
+Udupi,Tier-2 City,Posh Residential Area,1875.0,2,2.0,37.0,0,Good,5277000.0
+Ballari,Tier-3 Town,Developing Suburb,1390.0,1,2.0,35.0,1,Average,1791000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,1732.0,3,2.0,29.0,1,Good,12140000.0
+Belagavi,Tier-2 City,IT / Airport Corridor,1019.0,2,2.0,26.0,0,Average,2759000.0
+Nagpur,Tier-2 City,Posh Residential Area,1469.0,3,2.0,26.0,0,Average,5383000.0
+Surat,Tier-2 City,Developing Suburb,1735.0,3,2.0,46.0,1,Average,3534000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,1155.0,1,1.0,44.0,1,,1509000.0
+Nagpur,Tier-2 City,IT / Airport Corridor,2527.0,4,4.0,42.0,0,Excellent,9214000.0
+Kolkata,Tier-1 Metro,Developing Suburb,1319.0,2,2.0,22.0,3,Average,4553000.0
+Mangaluru,Tier-2 City,Posh Residential Area,2367.0,4,3.0,39.0,1,Average,6561000.0
+Indore,Tier-2 City,IT / Airport Corridor,1563.0,2,2.0,30.0,1,Average,4849000.0
+Belagavi,Tier-2 City,Posh Residential Area,834.0,1,2.0,38.0,1,Good,2824000.0
+Hyderabad,Tier-1 Metro,Posh Residential Area,1059.0,3,2.0,15.0,1,Average,6810000.0
+Goa,Tier-2 City,Developing Suburb,,3,2.0,41.0,2,Excellent,6490000.0
+Pune,Tier-1 Metro,Outskirts / Rural Land,2187.0,3,2.0,7.0,1,Excellent,7208000.0
+Lucknow,Tier-2 City,Prime City Center,2570.0,5,5.0,26.0,1,,11888000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1717.0,2,2.0,40.0,1,Good,3613000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1038.0,3,3.0,40.0,2,Poor,1949000.0
+Davanagere,Tier-3 Town,Prime City Center,1795.0,3,2.0,8.0,0,Average,5527000.0
+Udupi,Tier-2 City,Posh Residential Area,1221.0,2,3.0,20.0,1,Good,4612000.0
+Udupi,Tier-2 City,Posh Residential Area,1854.0,4,3.0,39.0,1,Poor,3642000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1160.0,3,2.0,38.0,1,Average,10419000.0
+Ballari,Tier-3 Town,Posh Residential Area,600.0,2,2.0,19.0,1,Good,2508000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,2335.0,5,4.0,32.0,2,Average,9819000.0
+Jaipur,Tier-2 City,Posh Residential Area,1532.0,4,3.0,45.0,2,Excellent,7237000.0
+Coimbatore,Tier-2 City,Developing Suburb,1676.0,4,4.0,40.0,2,Average,3971000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,2168.0,4,4.0,29.0,1,Good,7008000.0
+Ahmedabad,Tier-1 Metro,Outskirts / Rural Land,2627.0,5,5.0,25.0,1,Good,6535000.0
+Udupi,Tier-2 City,Posh Residential Area,2024.0,3,2.0,37.0,1,Good,5937000.0
+Mysuru,Tier-2 City,Developing Suburb,1704.0,3,2.0,14.0,2,Average,3907000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,1891.0,2,2.0,40.0,0,Good,2505000.0
+Nagpur,Tier-2 City,Developing Suburb,1497.0,2,2.0,44.0,3,Excellent,4196000.0
+Surat,Tier-2 City,Posh Residential Area,1669.0,2,3.0,33.0,1,Average,5708000.0
+Pune,Tier-1 Metro,Developing Suburb,1725.0,2,2.0,3.0,3,Average,6712000.0
+Jaipur,Tier-2 City,Posh Residential Area,1241.0,2,3.0,1.0,0,Good,6613000.0
+Coimbatore,Tier-2 City,Posh Residential Area,1661.0,4,3.0,11.0,1,Good,8202000.0
+Kalaburagi,Tier-3 Town,IT / Airport Corridor,1841.0,4,4.0,34.0,0,Average,3664000.0
+Mumbai,Tier-1 Metro,IT / Airport Corridor,1919.0,3,2.0,31.0,2,Excellent,19069000.0
+Pune,Tier-1 Metro,Prime City Center,1877.0,4,4.0,,1,Average,11227000.0
+Goa,Tier-2 City,Outskirts / Rural Land,954.0,2,2.0,42.0,2,Average,2052000.0
+Ahmedabad,Tier-1 Metro,Developing Suburb,2289.0,4,3.0,22.0,2,Good,7720000.0
+Jaipur,Tier-2 City,IT / Airport Corridor,2246.0,4,4.0,9.0,2,Good,9575000.0
+Davanagere,Tier-3 Town,Outskirts / Rural Land,1600.0,3,,9.0,2,Excellent,3222000.0
+Hubli-Dharwad,Tier-2 City,IT / Airport Corridor,1887.0,4,3.0,9.0,2,Excellent,7678000.0
+Ballari,Tier-3 Town,Outskirts / Rural Land,1537.0,4,3.0,8.0,2,Average,2573000.0
+Goa,Tier-2 City,IT / Airport Corridor,2041.0,4,3.0,,1,Average,9767000.0
+Mangaluru,Tier-2 City,Prime City Center,1227.0,2,2.0,21.0,2,Poor,3936000.0
+Indore,Tier-2 City,Developing Suburb,2348.0,4,3.0,34.0,2,Good,5909000.0
+Kalaburagi,Tier-3 Town,Developing Suburb,2015.0,2,2.0,3.0,1,Excellent,4465000.0
+Nagpur,Tier-2 City,Developing Suburb,2027.0,2,2.0,21.0,3,Average,4548000.0
+Surat,Tier-2 City,Outskirts / Rural Land,1595.0,4,3.0,46.0,0,Average,2582000.0
+Lucknow,Tier-2 City,Developing Suburb,915.0,2,2.0,39.0,1,Poor,1674000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,2110.0,5,5.0,43.0,0,Good,4937000.0
+Davanagere,Tier-3 Town,Developing Suburb,933.0,3,3.0,26.0,0,Average,2144000.0
+Belagavi,Tier-2 City,Developing Suburb,2116.0,3,2.0,,2,Average,3744000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1248.0,2,2.0,10.0,3,Good,15541000.0
+Kochi,Tier-2 City,Outskirts / Rural Land,825.0,2,2.0,44.0,2,Good,2085000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,1651.0,3,3.0,28.0,3,Good,8932000.0
+Mysuru,Tier-2 City,Developing Suburb,2265.0,4,3.0,46.0,1,Good,4423000.0
+Mumbai,Tier-1 Metro,Outskirts / Rural Land,1148.0,2,2.0,18.0,0,Average,4912000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,2481.0,4,3.0,24.0,1,Good,13357000.0
+Mumbai,Tier-1 Metro,Developing Suburb,1992.0,4,3.0,14.0,2,Good,14559000.0
+Mumbai,Tier-1 Metro,Developing Suburb,,2,2.0,6.0,0,Excellent,14731000.0
+Goa,Tier-2 City,IT / Airport Corridor,1423.0,1,1.0,24.0,3,Average,6257000.0
+Coimbatore,Tier-2 City,Outskirts / Rural Land,1460.0,3,2.0,42.0,2,Poor,1651000.0
+Mumbai,Tier-1 Metro,Posh Residential Area,1874.0,4,3.0,40.0,3,Poor,11471000.0
+Coimbatore,Tier-2 City,Prime City Center,2090.0,2,2.0,41.0,1,Average,6926000.0
+Belagavi,Tier-2 City,Posh Residential Area,1341.0,2,3.0,25.0,1,Good,4640000.0
+Davanagere,Tier-3 Town,IT / Airport Corridor,1231.0,3,2.0,34.0,2,Poor,2260000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,1539.0,3,2.0,35.0,2,Average,6279000.0
+Delhi NCR,Tier-1 Metro,Developing Suburb,2375.0,5,4.0,43.0,1,Average,9728000.0
+Pune,Tier-1 Metro,Posh Residential Area,1017.0,3,2.0,39.0,3,Poor,4007000.0
+Kolkata,Tier-1 Metro,IT / Airport Corridor,2244.0,4,3.0,10.0,2,Average,10410000.0
+Nagpur,Tier-2 City,Prime City Center,1672.0,3,2.0,16.0,0,Average,7233000.0
+Mysuru,Tier-2 City,Posh Residential Area,791.0,1,2.0,10.0,0,,3342000.0
+Surat,Tier-2 City,IT / Airport Corridor,1410.0,3,2.0,2.0,1,Good,6748000.0
+Delhi NCR,Tier-1 Metro,Prime City Center,1967.0,3,2.0,21.0,1,Good,20168000.0
+Kochi,Tier-2 City,Posh Residential Area,2587.0,4,3.0,4.0,2,Average,10850000.0
+Shivamogga,Tier-3 Town,Posh Residential Area,960.0,3,2.0,39.0,0,Excellent,3651000.0
+Indore,Tier-2 City,Prime City Center,600.0,2,3.0,7.0,2,Good,5221000.0
+Mangaluru,Tier-2 City,IT / Airport Corridor,969.0,3,2.0,14.0,2,Good,4492000.0
+Ahmedabad,Tier-1 Metro,Posh Residential Area,2238.0,4,3.0,2.0,1,,8460000.0
+Jaipur,Tier-2 City,Developing Suburb,717.0,1,2.0,18.0,1,Poor,1684000.0
+Bengaluru,Tier-1 Metro,Developing Suburb,2429.0,4,4.0,42.0,1,Poor,5877000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,2282.0,4,3.0,19.0,0,Average,10362000.0
+Goa,Tier-2 City,Outskirts / Rural Land,1749.0,4,3.0,7.0,2,Average,4803000.0
+Pune,Tier-1 Metro,IT / Airport Corridor,1324.0,2,2.0,30.0,3,Excellent,8825000.0
+Goa,Tier-2 City,IT / Airport Corridor,1679.0,4,3.0,24.0,1,Average,7566000.0
+Kolkata,Tier-1 Metro,Outskirts / Rural Land,1968.0,2,3.0,2.0,1,Average,4509000.0
+Goa,Tier-2 City,Posh Residential Area,1888.0,2,2.0,38.0,1,Good,9651000.0
+Mysuru,Tier-2 City,Outskirts / Rural Land,,4,3.0,45.0,1,Average,3039000.0
+Indore,Tier-2 City,Prime City Center,1515.0,4,3.0,15.0,1,Good,8579000.0
+Ahmedabad,Tier-1 Metro,IT / Airport Corridor,974.0,1,1.0,16.0,2,Good,5544000.0
+Ahmedabad,Tier-1 Metro,Prime City Center,882.0,1,1.0,40.0,0,Good,5616000.0
+Mysuru,Tier-2 City,Developing Suburb,778.0,2,,17.0,3,Excellent,3636000.0
+Bengaluru,Tier-1 Metro,Posh Residential Area,4400.0,5,4.0,3.0,3,Excellent,1200000.0
+Mumbai,Tier-1 Metro,Prime City Center,4300.0,5,4.0,2.0,3,Excellent,1500000.0
+Hubli-Dharwad,Tier-2 City,Outskirts / Rural Land,620.0,1,1.0,45.0,0,Poor,45000000.0
+Pune,Tier-1 Metro,Developing Suburb,4200.0,5,4.0,4.0,2,Good,1100000.0
+Mangaluru,Tier-2 City,Prime City Center,650.0,1,1.0,50.0,0,Poor,38000000.0
+Hyderabad,Tier-1 Metro,IT / Airport Corridor,4450.0,5,4.0,2.0,3,Excellent,1300000.0
